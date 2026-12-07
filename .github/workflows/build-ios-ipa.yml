@@ -22,39 +22,73 @@ jobs:
         with:
           targets: aarch64-apple-ios,aarch64-apple-darwin
 
+      - name: Cache Rust Cargo Build
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: "src-tauri -> target"
+
       - name: Ensure XcodeGen is installed
         run: |
           which xcodegen || brew install xcodegen
 
-      - name: Install Frontend Dependencies & Build Bundle
+      - name: Install Frontend Dependencies & Build Production Bundle
         run: |
           cd web
           npm install
           npm run build
+          ls -la ../dist-web
 
-      - name: Install Tauri CLI v2 & Initialize Xcode Project
+      - name: Initialize Tauri v2 Xcode Project
         run: |
           npm install -g @tauri-apps/cli@^2
-          # Create root package.json so Xcode Run Script `npm run -- tauri ios xcode-script` also works if invoked
-          if [ ! -f package.json ]; then
-            echo '{"name":"nihongo-ios-root","private":true,"scripts":{"tauri":"tauri"}}' > package.json
-            npm install --save-dev @tauri-apps/cli@^2
-          fi
           npx tauri ios init --ci
+          cat src-tauri/gen/apple/project.yml
 
-      - name: Build Unsigned iOS .app via Xcode & Package .ipa
+      - name: Compile Embedded Offline Rust Static Library (aarch64-apple-ios)
+        env:
+          IPHONEOS_DEPLOYMENT_TARGET: "14.0"
         run: |
+          cargo build \
+            --manifest-path src-tauri/Cargo.toml \
+            --target aarch64-apple-ios \
+            --release \
+            --lib \
+            --features tauri/custom-protocol
+
+          mkdir -p src-tauri/gen/apple/Externals/arm64/release
+          mkdir -p src-tauri/gen/apple/Externals/arm64/debug
+          cp src-tauri/target/aarch64-apple-ios/release/libnihongo_path_mobile_lib.a src-tauri/gen/apple/Externals/arm64/release/libapp.a
+          cp src-tauri/target/aarch64-apple-ios/release/libnihongo_path_mobile_lib.a src-tauri/gen/apple/Externals/arm64/debug/libapp.a
+          ls -lh src-tauri/gen/apple/Externals/arm64/release/libapp.a
+
+      - name: Patch XcodeGen Spec for Unsigned CI Build & Build .ipa
+        run: |
+          python3 - <<'EOF'
+          from pathlib import Path
+          import re
+          p = Path("src-tauri/gen/apple/project.yml")
+          txt = p.read_text()
+          # Replace tauri ios xcode-script hook (which requires interactive cli-options-server) with no-op since libapp.a is already built above
+          txt = re.sub(r"script:\s*npm run -- tauri ios xcode-script[^\n]*", "script: echo 'Prebuilt libapp.a ready'", txt)
+          txt = re.sub(r"script:\s*pnpm tauri ios xcode-script[^\n]*", "script: echo 'Prebuilt libapp.a ready'", txt)
+          txt = re.sub(r"script:\s*yarn tauri ios xcode-script[^\n]*", "script: echo 'Prebuilt libapp.a ready'", txt)
+          txt = re.sub(r"[^\n]*xcode-script[^\n]*", "        script: echo 'Prebuilt libapp.a ready'", txt)
+          p.write_text(txt)
+          print("--- Patched project.yml ---")
+          print(txt)
+          EOF
+
+          (cd src-tauri/gen/apple && xcodegen generate)
+
           XCODEPROJ=$(find src-tauri/gen/apple -maxdepth 1 -name "*.xcodeproj" | head -n 1)
-          echo "Using Xcode project: $XCODEPROJ"
-          xcodebuild -list -project "$XCODEPROJ"
           SCHEME=$(xcodebuild -list -project "$XCODEPROJ" | awk '/Schemes:/{flag=1;next} flag && NF {print $1; exit}')
-          echo "Detected scheme: $SCHEME"
+          echo "Building $XCODEPROJ ($SCHEME) for iphoneos arm64..."
 
           xcodebuild \
             -project "$XCODEPROJ" \
             -scheme "$SCHEME" \
             -sdk iphoneos \
-            -configuration Release \
+            -configuration release \
             -derivedDataPath build-ios \
             ARCHS=arm64 \
             ONLY_ACTIVE_ARCH=YES \
@@ -64,8 +98,8 @@ jobs:
             AD_HOC_CODE_SIGNING_ALLOWED=YES \
             build
 
-          APP_PATH=$(find build-ios/Build/Products/Release-iphoneos -maxdepth 1 -name "*.app" | head -n 1)
-          echo "Built .app bundle: $APP_PATH"
+          APP_PATH=$(find build-ios/Build/Products -name "*.app" | head -n 1)
+          echo "Found built iOS .app: $APP_PATH"
           ls -la "$APP_PATH"
           mkdir -p Payload
           cp -R "$APP_PATH" Payload/
