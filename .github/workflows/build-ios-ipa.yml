@@ -1,0 +1,80 @@
+name: Build iOS Offline IPA (Tauri v2)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+
+jobs:
+  build-ios-ipa:
+    runs-on: macos-15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Setup Rust Toolchain for iOS ARM64
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-ios,aarch64-apple-darwin
+
+      - name: Ensure XcodeGen is installed
+        run: |
+          which xcodegen || brew install xcodegen
+
+      - name: Install Frontend Dependencies & Build Bundle
+        run: |
+          cd web
+          npm install
+          npm run build
+
+      - name: Install Tauri CLI v2 & Initialize Xcode Project
+        run: |
+          npm install -g @tauri-apps/cli@^2
+          # Create root package.json so Xcode Run Script `npm run -- tauri ios xcode-script` also works if invoked
+          if [ ! -f package.json ]; then
+            echo '{"name":"nihongo-ios-root","private":true,"scripts":{"tauri":"tauri"}}' > package.json
+            npm install --save-dev @tauri-apps/cli@^2
+          fi
+          npx tauri ios init --ci
+
+      - name: Build Unsigned iOS .app via Xcode & Package .ipa
+        run: |
+          XCODEPROJ=$(find src-tauri/gen/apple -maxdepth 1 -name "*.xcodeproj" | head -n 1)
+          echo "Using Xcode project: $XCODEPROJ"
+          xcodebuild -list -project "$XCODEPROJ"
+          SCHEME=$(xcodebuild -list -project "$XCODEPROJ" | awk '/Schemes:/{flag=1;next} flag && NF {print $1; exit}')
+          echo "Detected scheme: $SCHEME"
+
+          xcodebuild \
+            -project "$XCODEPROJ" \
+            -scheme "$SCHEME" \
+            -sdk iphoneos \
+            -configuration Release \
+            -derivedDataPath build-ios \
+            ARCHS=arm64 \
+            ONLY_ACTIVE_ARCH=YES \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            AD_HOC_CODE_SIGNING_ALLOWED=YES \
+            build
+
+          APP_PATH=$(find build-ios/Build/Products/Release-iphoneos -maxdepth 1 -name "*.app" | head -n 1)
+          echo "Built .app bundle: $APP_PATH"
+          ls -la "$APP_PATH"
+          mkdir -p Payload
+          cp -R "$APP_PATH" Payload/
+          zip -qr NihongoPath-iOS-Offline.ipa Payload
+          ls -lh NihongoPath-iOS-Offline.ipa
+
+      - name: Upload NihongoPath-iOS-Offline.ipa Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: NihongoPath-iOS-Offline-IPA
+          path: NihongoPath-iOS-Offline.ipa
+          retention-days: 30

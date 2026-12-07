@@ -1,0 +1,5234 @@
+{
+  "generatedAt": "2026-12-03T07:09:02.737Z",
+  "conjugationCatalog": [
+    {
+      "id": "conj-kau",
+      "kanji": "買う",
+      "reading": "かう",
+      "meaning": "买",
+      "group": "godan",
+      "groupLabel": "五段动词（う尾）",
+      "level": "N5",
+      "pitchAccent": 0,
+      "forms": [
+        {
+          "formCode": "polite",
+          "formLabel": "ます形（敬体）",
+          "kanji": "買います",
+          "reading": "かいます",
+          "ruleNote": "五段词尾「う」变イ段「い」+ ます"
+        },
+        {
+          "formCode": "te",
+          "formLabel": "て形（连接/请求）",
+          "kanji": "買って",
+          "reading": "かって",
+          "ruleNote": "う尾发生促音便：う → って / った；未然形注意变「わ」而非「あ」"
+        },
+        {
+          "formCode": "nai",
+          "formLabel": "ない形（简体否定）",
+          "kanji": "買わない",
+          "reading": "かわない",
+          "ruleNote": "五段词尾「う」变ア段「わ」+ ない"
+        },
+        {
+          "formCode": "ta",
+          "formLabel": "た形（简体过去）",
+          "kanji": "買った",
+          "reading": "かった",
+          "ruleNote": "う尾发生促音便：う → って / った；未然形注意变「わ」而非「あ」"
+        },
+        {
+          "formCode": "potential",
+          "formLabel": "可能形（能/会）",
+          "kanji": "買える",
+          "reading": "かえる",
+          "ruleNote": "五段词尾「う」变エ段「え」+ る"
+        },
+        {
+          "formCode": "volitional",
+          "formLabel": "意向形（吧/打算）",
+          "kanji": "買おう",
+          "reading": "かおう",
+          "ruleNote": "五段词尾「う」变オ段「お」+ う"
+        },
+        {
+          "formCode": "passive",
+          "formLabel": "被动形（被…）",
+          "kanji": "買われる",
+          "reading": "かわれる",
+          "ruleNote": "五段词尾「う」变ア段「わ」+ れる"
+        },
+        {
+          "formCode": "causative",
+          "formLabel": "使役形（让…）",
+          "kanji": "買わせる",
+          "reading": "かわせる",
+          "ruleNote": "五段词尾「う」变ア段「わ」+ せる"
+        },
+        {
+          "formCode": "conditional",
+          "formLabel": "假定形（如果…ば）",
+          "kanji": "買えば",
+          "reading": "かえば",
+          "ruleNote": "五段词尾「う」变エ段「え」+ ば"
+        }
+      ]
+    },
+    {
+      "id": "conj-au",
+      "kanji": "会う",
+      "reading": "あう",
+      "meaning": "见面",
+      "group": "godan",
+      "groupLabel": "五段动词（う尾）",
+      "level": "N5",
+      "pitchAccent": 1,
+      "forms": [
+        {
+          "formCode": "polite",
+          "formLabel": "ます形（敬体）",
+          "kanji": "会います",
+          "reading": "あいます",
+          "ruleNote": "五段词尾「う」变イ段「い」+ ます"
+        },
+        {
+          "formCode": "te",
+          "formLabel": "て形（连接/请求）",
+          "kanji": "会って",
+          "reading": "あって",
+          "ruleNote": "う尾发生促音便：う → って / った；未然形注意变「わ」而非「あ」"
+        },
+        {
+          "formCode": "nai",
+          "formLabel": "ない形（简体否定）",
+          "kanji": "会わない",
+          "reading": "あわない",
+          "ruleNote": "五段词尾「う」变ア段「わ」+ ない"
+        },
+        {
+          "formCode": "ta",
+          "formLabel": "た形（简体过去）",
+          "kanji": "会った",
+          "reading": "あった",
+          "ruleNote": "う尾发生促音便：う → って / った；未然形注意变「わ」而非「あ」"
+        },
+        {
+          "formCode": "potential",
+          "formLabel": "可能形（能/会）",
+          "kanji": "会える",
+          "reading": "あえる",
+          "ruleNote": "五段词尾「う」变エ段「え」+ る"
+        },
+        {
+          "formCode": "volitional",
+          "formLabel": "意向形（吧/打算）",
+          "kanji": "会おう",
+          "reading": "あおう",
+          "ruleNote": "五段词尾「う」变オ段「お」+ う"
+        },
+        {
+          "formCode": "passive",
+          "formLabel": "被动形（被…）",
+          "kanji": "会われる",
+          "reading": "あわれる",
+          "ruleNote": "五段词尾「う」变ア段「わ」+ れる"
+        },
+        {
+          "formCode": "causative",
+          "formLabel": "使役形（让…）",
+          "kanji": "会わせる",
+          "reading": "あわせる",
+          "ruleNote": "五段词尾「う」变ア段「わ」+ せる"
+        },
+        {
+          "formCode": "conditional",
+          "formLabel": "假定形（如果…ば）",
+          "kanji": "会えば",
+          "reading": "あえば",
+          "ruleNote": "五段词尾「う」变エ段「え」+ ば"
+        }
+      ]
+    },
+    {
+      "id": "conj-kaku",
+      "kanji": "書く",
+      "reading": "かく",
+      "meaning": "写",
+      "group": "godan",
+      "groupLabel": "五段动词（く尾）",
+      "level": "N5",
+      "pitchAccent": 1,
+      "forms": [
+        {
+          "formCode": "polite",
+          "formLabel": "ます形（敬体）",
+          "kanji": "書きます",
+          "reading": "かきます",
+          "ruleNote": "五段词尾「く」变イ段「き」+ ます"
+        },
+        {
+          "formCode": "te",
+          "formLabel": "て形（连接/请求）",
+          "kanji": "書いて",
+          "reading": "かいて",
+          "ruleNote": "く尾发生イ音便：く → いて / いた"
+        },
+        {
+          "formCode": "nai",
+          "formLabel": "ない形（简体否定）",
+          "kanji": "書かない",
+          "reading": "かかない",
+          "ruleNote": "五段词尾「く」变ア段「か」+ ない"
+        },
+        {
+          "formCode": "ta",
+          "formLabel": "た形（简体过去）",
+          "kanji": "書いた",
+          "reading": "かいた",
+          "ruleNote": "く尾发生イ音便：く → いて / いた"
+        },
+        {
+          "formCode": "potential",
+          "formLabel": "可能形（能/会）",
+          "kanji": "書ける",
+          "reading": "かける",
+          "ruleNote": "五段词尾「く」变エ段「け」+ る"
+        },
+        {
+          "formCode": "volitional",
+          "formLabel": "意向形（吧/打算）",
+          "kanji": "書こう",
+          "reading": "かこう",
+          "ruleNote": "五段词尾「く」变オ段「こ」+ う"
+        },
+        {
+          "formCode": "passive",
+          "formLabel": "被动形（被…）",
+          "kanji": "書かれる",
+          "reading": "かかれる",
+          "ruleNote": "五段词尾「く」变ア段「か」+ れる"
+        },
+        {
+          "formCode": "causative",
+          "formLabel": "使役形（让…）",
+          "kanji": "書かせる",
+          "reading": "かかせる",
+          "ruleNote": "五段词尾「く」变ア段「か」+ せる"
+        },
+        {
+          "formCode": "conditional",
+          "formLabel": "假定形（如果…ば）",
+          "kanji": "書けば",
+          "reading": "かけば",
+          "ruleNote": "五段词尾「く」变エ段「け」+ ば"
+        }
+      ]
+    },
+    {
+      "id": "conj-kiku",
+      "kanji": "聞く",
+      "reading": "きく",
+      "meaning": "听 / 问",
+      "group": "godan",
+      "groupLabel": "五段动词（く尾）",
+      "level": "N5",
+      "pitchAccent": 0,
+      "forms": [
+        {
+          "formCode": "polite",
+          "formLabel": "ます形（敬体）",
+          "kanji": "聞きます",
+          "reading": "ききます",
+          "ruleNote": "五段词尾「く」变イ段「き」+ ます"
+        },
+        {
+          "formCode": "te",
+          "formLabel": "て形（连接/请求）",
+          "kanji": "聞いて",
+          "reading": "きいて",
+          "ruleNote": "く尾发生イ音便：く → いて / いた"
+        },
+        {
+          "formCode": "nai",
+          "formLabel": "ない形（简体否定）",
+          "kanji": "聞かない",
+          "reading": "きかない",
+          "ruleNote": "五段词尾「く」变ア段「か」+ ない"
+        },
+        {
+          "formCode": "ta",
+          "formLabel": "た形（简体过去）",
+          "kanji": "聞いた",
+          "reading": "きいた",
+          "ruleNote": "く尾发生イ音便：く → いて / いた"
+        },
+        {
+          "formCode": "potential",
+          "formLabel": "可能形（能/会）",
+          "kanji": "聞ける",
+          "reading": "きける",
+          "ruleNote": "五段词尾「く」变エ段「け」+ る"
+        },
+        {
+          "formCode": "volitional",
+          "formLabel": "意向形（吧/打算）",
+          "kanji": "聞こう",
+          "reading": "きこう",
+          "ruleNote": "五段词尾「く」变オ段「こ」+ う"
+        },
+        {
+          "formCode": "passive",
+          "formLabel": "被动形（被…）",
+          "kanji": "聞かれる",
+          "reading": "きかれる",
+          "ruleNote": "五段词尾「く」变ア段「か」+ れる"
+        },
+        {
+          "formCode": "causative",
+          "formLabel": "使役形（让…）",
+          "kanji": "聞かせる",
+          "reading": "きかせる",
+          "ruleNote": "五段词尾「く」变ア段「か」+ せる"
+        },
+        {
+          "formCode": "conditional",
+          "formLabel": "假定形（如果…ば）",
+          "kanji": "聞けば",
+          "reading": "きけば",
+          "ruleNote": "五段词尾「く」变エ段「け」+ ば"
+        }
+      ]
+    },
+    {
+      "id": "conj-iku",
+      "kanji": "行く",
+      "reading": "いく",
+      "meaning": "去",
+      "group": "godan",
+      "groupLabel": "五段动词（特例）",
+      "level": "N5",
+      "pitchAccent": 0,
+      "forms": [
+        {
+          "formCode": "polite",
+          "formLabel": "ます形（敬体）",
+          "kanji": "行きます",
+          "reading": "いきます",
+          "ruleNote": "五段词尾「く」变イ段「き」+ ます"
+        },
+        {
+          "formCode": "te",
+          "formLabel": "て形（连接/请求）",
+          "kanji": "行って",
+          "reading": "いって",
+          "ruleNote": "特例！「行く」虽以く结尾，但て形/た形发生促音便：行く → 行って / 行った"
+        },
+        {
+          "formCode": "nai",
+          "formLabel": "ない形（简体否定）",
+          "kanji": "行かない",
+          "reading": "いかない",
+          "ruleNote": "五段词尾「く」变ア段「か」+ ない"
+        },
+        {
+          "formCode": "ta",
+          "formLabel": "た形（简体过去）",
+          "kanji": "行った",
+          "reading": "いった",
+          "ruleNote": "特例！「行く」虽以く结尾，但て形/た形发生促音便：行く → 行って / 行った"
+        },
+        {
+          "formCode": "potential",
+          "formLabel": "可能形（能/会）",
+          "kanji": "行ける",
+          "reading": "いける",
+          "ruleNote": "五段词尾「く」变エ段「け」+ る"
+        },
+        {
+          "formCode": "volitional",
+          "formLabel": "意向形（吧/打算）",
+          "kanji": "行こう",
+          "reading": "いこう",
+          "ruleNote": "五段词尾「く」变オ段「こ」+ う"
+        },
+        {
+          "formCode": "passive",
+          "formLabel": "被动形（被…）",
+          "kanji": "行かれる",
+          "reading": "いかれる",
+          "ruleNote": "五段词尾「く」变ア段「か」+ れる"
+        },
+        {
+          "formCode": "causative",
+          "formLabel": "使役形（让…）",
+          "kanji": "行かせる",
+          "reading": "いかせる",
+          "ruleNote": "五段词尾「く」变ア段「か」+ せる"
+        },
+        {
+          "formCode": "conditional",
+          "formLabel": "假定形（如果…ば）",
+          "kanji": "行けば",
+          "reading": "いけば",
+          "ruleNote": "五段词尾「く」变エ段「け」+ ば"
+        }
+      ]
+    },
+    {
+      "id": "conj-oyogu",
+      "kanji": "泳ぐ",
+      "reading": "およぐ",
+      "meaning": "游泳",
+      "group": "godan",
+      "groupLabel": "五段动词（ぐ尾）",
+      "level": "N5",
+      "pitchAccent": 2,
+      "forms": [
+        {
+          "formCode": "polite",
+          "formLabel": "ます形（敬体）",
+          "kanji": "泳ぎます",
+          "reading": "およぎます",
+          "ruleNote": "五段词尾「ぐ」变イ段「ぎ」+ ます"
+        },
+        {
+          "formCode": "te",
+          "formLabel": "て形（连接/请求）",
+          "kanji": "泳いで",
+          "reading": "およいで",
+          "ruleNote": "ぐ尾发生浊化イ音便：ぐ → いで / いだ"
+        },
+        {
+          "formCode": "nai",
+          "formLabel": "ない形（简体否定）",
+          "kanji": "泳がない",
+          "reading": "およがない",
+          "ruleNote": "五段词尾「ぐ」变ア段「が」+ ない"
+        },
+        {
+          "formCode": "ta",
+          "formLabel": "た形（简体过去）",
+          "kanji": "泳いだ",
+          "reading": "およいだ",
+          "ruleNote": "ぐ尾发生浊化イ音便：ぐ → いで / いだ"
+        },
+        {
+          "formCode": "potential",
+          "formLabel": "可能形（能/会）",
+          "kanji": "泳げる",
+          "reading": "およげる",
+          "ruleNote": "五段词尾「ぐ」变エ段「げ」+ る"
+        },
+        {
+          "formCode": "volitional",
+          "formLabel": "意向形（吧/打算）",
+          "kanji": "泳ごう",
+          "reading": "およごう",
+          "ruleNote": "五段词尾「ぐ」变オ段「ご」+ う"
+        },
+        {
+          "formCode": "passive",
+          "formLabel": "被动形（被…）",
+          "kanji": "泳がれる",
+          "reading": "およがれる",
+          "ruleNote": "五段词尾「ぐ」变ア段「が」+ れる"
+        },
+        {
+          "formCode": "causative",
+          "formLabel": "使役形（让…）",
+          "kanji": "泳がせる",
+          "reading": "およがせる",
+          "ruleNote": "五段词尾「ぐ」变ア段「が」+ せる"
+        },
+        {
+          "formCode": "conditional",
+          "formLabel": "假定形（如果…ば）",
+          "kanji": "泳げば",
+          "reading": "およげば",
+          "ruleNote": "五段词尾「ぐ」变エ段「げ」+ ば"
+        }
+      ]
+    },
+    {
+      "id": "conj-isogu",
+      "kanji": "急ぐ",
+      "reading": "いそぐ",
+      "meaning": "赶紧 / 匆忙",
+      "group": "godan",
+      "groupLabel": "五段动词（ぐ尾）",
+      "level": "N4",
+      "pitchAccent": 2,
+      "forms": [
+        {
+          "formCode": "polite",
+          "formLabel": "ます形（敬体）",
+          "kanji": "急ぎます",
+          "reading": "いそぎます",
+          "ruleNote": "五段词尾「ぐ」变イ段「ぎ」+ ます"
+        },
+        {
+          "formCode": "te",
+          "formLabel": "て形（连接/请求）",
+          "kanji": "急いで",
+          "reading": "いそいで",
+          "ruleNote": "ぐ尾发生浊化イ音便：ぐ → いで / いだ"
+        },
+        {
+          "formCode": "nai",
+          "formLabel": "ない形（简体否定）",
+          "kanji": "急がない",
+          "reading": "いそがない",
+          "ruleNote": "五段词尾「ぐ」变ア段「が」+ ない"
+        },
+        {
+          "formCode": "ta",
+          "formLabel": "た形（简体过去）",
+          "kanji": "急いだ",
+          "reading": "いそいだ",
+          "ruleNote": "ぐ尾发生浊化イ音便：ぐ → いで / いだ"
+        },
+        {
+          "formCode": "potential",
+          "formLabel": "可能形（能/会）",
+          "kanji": "急げる",
+          "reading": "いそげる",
+          "ruleNote": "五段词尾「ぐ」变エ段「げ」+ る"
+        },
+        {
+          "formCode": "volitional",
+          "formLabel": "意向形（吧/打算）",
+          "kanji": "急ごう",
+          "reading": "いそごう",
+          "ruleNote": "五段词尾「ぐ」变オ段「ご」+ う"
+        },
+        {
+          "formCode": "passive",
+          "formLabel": "被动形（被…）",
+          "kanji": "急がれる",
+          "reading": "いそがれる",
+          "ruleNote": "五段词尾「ぐ」变ア段「が」+ れる"
+        },
+        {
+          "formCode": "causative",
+          "formLabel": "使役形（让…）",
+          "kanji": "急がせる",
+          "reading": "いそがせる",
+          "ruleNote": "五段词尾「ぐ」变ア段「が」+ せる"
+        },
+        {
+          "formCode": "conditional",
+          "formLabel": "假定形（如果…ば）",
+          "kanji": "急げば",
+          "reading": "いそげば",
+          "ruleNote": "五段词尾「ぐ」变エ段「げ」+ ば"
+        }
+      ]
+    },
+    {
+      "id": "conj-hanasu",
+      "kanji": "話す",
+      "reading": "はなす",
+      "meaning": "说话 / 交谈",
+      "group": "godan",
+      "groupLabel": "五段动词（す尾）",
+      "level": "N5",
+      "pitchAccent": 2,
+      "forms": [
+        {
+          "formCode": "polite",
+          "formLabel": "ます形（敬体）",
+          "kanji": "話します",
+          "reading": "はなします",
+          "ruleNote": "五段词尾「す」变イ段「し」+ ます"
+        },
+        {
+          "formCode": "te",
+          "formLabel": "て形（连接/请求）",
+          "kanji": "話して",
+          "reading": "はなして",
+          "ruleNote": "す尾直接变连用形：す → して / した"
+        },
+        {
+          "formCode": "nai",
+          "formLabel": "ない形（简体否定）",
+          "kanji": "話さない",
+          "reading": "はなさない",
+          "ruleNote": "五段词尾「す」变ア段「さ」+ ない"
+        },
+        {
+          "formCode": "ta",
+          "formLabel": "た形（简体过去）",
+          "kanji": "話した",
+          "reading": "はなした",
+          "ruleNote": "す尾直接变连用形：す → して / した"
+        },
+        {
+          "formCode": "potential",
+          "formLabel": "可能形（能/会）",
+          "kanji": "話せる",
+          "reading": "はなせる",
+          "ruleNote": "五段词尾「す」变エ段「せ」+ る"
+        },
+        {
+          "formCode": "volitional",
+          "formLabel": "意向形（吧/打算）",
+          "kanji": "話そう",
+          "reading": "はなそう",
+          "ruleNote": "五段词尾「す」变オ段「そ」+ う"
+        },
+        {
+          "formCode": "passive",
+          "formLabel": "被动形（被…）",
+          "kanji": "話される",
+          "reading": "はなされる",
+          "ruleNote": "五段词尾「す」变ア段「さ」+ れる"
+        },
+        {
+          "formCode": "causative",
+          "formLabel": "使役形（让…）",
+          "kanji": "話させる",
+          "reading": "はなさせる",
+          "ruleNote": "五段词尾「す」变ア段「さ」+ せる"
+        },
+        {
+          "formCode": "conditional",
+          "formLabel": "假定形（如果…ば）",
+          "kanji": "話せば",
+          "reading": "はなせば",
+          "ruleNote": "五段词尾「す」变エ段「せ」+ ば"
+        }
+      ]
+    },
+    {
+      "id": "conj-matsu",
+      "kanji": "待つ",
+      "reading": "まつ",
+      "meaning": "等待",
+      "group": "godan",
+      "groupLabel": "五段动词（つ尾）",
+      "level": "N5",
+      "pitchAccent": 1,
+      "forms": [
+        {
+          "formCode": "polite",
+          "formLabel": "ます形（敬体）",
+          "kanji": "待ちます",
+          "reading": "まちます",
+          "ruleNote": "五段词尾「つ」变イ段「ち」+ ます"
+        },
+        {
+          "formCode": "te",
+          "formLabel": "て形（连接/请求）",
+          "kanji": "待って",
+          "reading": "まって",
+          "ruleNote": "つ尾发生促音便：つ → って / った"
+        },
+        {
+          "formCode": "nai",
+          "formLabel": "ない形（简体否定）",
+          "kanji": "待たない",
+          "reading": "またない",
+          "ruleNote": "五段词尾「つ」变ア段「た」+ ない"
+        },
+        {
+          "formCode": "ta",
+          "formLabel": "た形（简体过去）",
+          "kanji": "待った",
+          "reading": "まった",
+          "ruleNote": "つ尾发生促音便：つ → って / った"
+        },
+        {
+          "formCode": "potential",
+          "formLabel": "可能形（能/会）",
+          "kanji": "待てる",
+          "reading": "まてる",
+          "ruleNote": "五段词尾「つ」变エ段「て」+ る"
+        },
+        {
+          "formCode": "volitional",
+          "formLabel": "意向形（吧/打算）",
+          "kanji": "待とう",
+          "reading": "まとう",
+          "ruleNote": "五段词尾「つ」变オ段「と」+ う"
+        },
+        {
+          "formCode": "passive",
+          "formLabel": "被动形（被…）",
+          "kanji": "待たれる",
+          "reading": "またれる",
+          "ruleNote": "五段词尾「つ」变ア段「た」+ れる"
+        },
+        {
+          "formCode": "causative",
+          "formLabel": "使役形（让…）",
+          "kanji": "待たせる",
+          "reading": "またせる",
+          "ruleNote": "五段词尾「つ」变ア段「た」+ せる"
+        },
+        {
+          "formCode": "conditional",
+          "formLabel": "假定形（如果…ば）",
+          "kanji": "待てば",
+          "reading": "まてば",
+          "ruleNote": "五段词尾「つ」变エ段「て」+ ば"
+        }
+      ]
+    },
+    {
+      "id": "conj-motsu",
+      "kanji": "持つ",
+      "reading": "もつ",
+      "meaning": "拿 / 持有",
+      "group": "godan",
+      "groupLabel": "五段动词（つ尾）",
+      "level": "N5",
+      "pitchAccent": 1,
+      "forms": [
+        {
+          "formCode": "polite",
+          "formLabel": "ます形（敬体）",
+          "kanji": "持ちます",
+          "reading": "もちます",
+          "ruleNote": "五段词尾「つ」变イ段「ち」+ ます"
+        },
+        {
+          "formCode": "te",
+          "formLabel": "て形（连接/请求）",
+          "kanji": "持って",
+          "reading": "もって",
+          "ruleNote": "つ尾发生促音便：つ → って / った"
+        },
+        {
+          "formCode": "nai",
+          "formLabel": "ない形（简体否定）",
+          "kanji": "持たない",
+          "reading": "もたない",
+          "ruleNote": "五段词尾「つ」变ア段「た」+ ない"
+        },
+        {
+          "formCode": "ta",
+          "formLabel": "た形（简体过去）",
+          "kanji": "持った",
+          "reading": "もった",
+          "ruleNote": "つ尾发生促音便：つ → って / った"
+        },
+        {
+          "formCode": "potential",
+          "formLabel": "可能形（能/会）",
+          "kanji": "持てる",
+          "reading": "もてる",
+          "ruleNote": "五段词尾「つ」变エ段「て」+ る"
+        },
+        {
+          "formCode": "volitional",
+          "formLabel": "意向形（吧/打算）",
+          "kanji": "持とう",
+          "reading": "もとう",
+          "ruleNote": "五段词尾「つ」变オ段「と」+ う"
+        },
+        {
+          "formCode": "passive",
+          "formLabel": "被动形（被…）",
+          "kanji": "持たれる",
+          "reading": "もたれる",
+          "ruleNote": "五段词尾「つ」变ア段「た」+ れる"
+        },
+        {
+          "formCode": "causative",
+          "formLabel": "使役形（让…）",
+          "kanji": "持たせる",
+          "reading": "もたせる",
+          "ruleNote": "五段词尾「つ」变ア段「た」+ せる"
+        },
+        {
+          "formCode": "conditional",
+          "formLabel": "假定形（如果…ば）",
+          "kanji": "持てば",
+          "reading": "もてば",
+          "ruleNote": "五段词尾「つ」变エ段「て」+ ば"
+        }
+      ]
+    },
+    {
+      "id": "conj-asobu",
+      "kanji": "遊ぶ",
+      "reading": "あそぶ",
+      "meaning": "玩耍",
+      "group": "godan",
+      "groupLabel": "五段动词（ぶ尾）",
+      "level": "N5",
+      "pitchAccent": 0,
+      "forms": [
+        {
+          "formCode": "polite",
+          "formLabel": "ます形（敬体）",
+          "kanji": "遊びます",
+          "reading": "あそびます",
+          "ruleNote": "五段词尾「ぶ」变イ段「び」+ ます"
+        },
+        {
+          "formCode": "te",
+          "formLabel": "て形（连接/请求）",
+          "kanji": "遊んで",
+          "reading": "あそんで",
+          "ruleNote": "ぶ尾发生拨音便：ぶ → んで / んだ"
+        },
+        {
+          "formCode": "nai",
+          "formLabel": "ない形（简体否定）",
+          "kanji": "遊ばない",
+          "reading": "あそばない",
+          "ruleNote": "五段词尾「ぶ」变ア段「ば」+ ない"
+        },
+        {
+          "formCode": "ta",
+          "formLabel": "た形（简体过去）",
+          "kanji": "遊んだ",
+          "reading": "あそんだ",
+          "ruleNote": "ぶ尾发生拨音便：ぶ → んで / んだ"
+        },
+        {
+          "formCode": "potential",
+          "formLabel": "可能形（能/会）",
+          "kanji": "遊べる",
+          "reading": "あそべる",
+          "ruleNote": "五段词尾「ぶ」变エ段「べ」+ る"
+        },
+        {
+          "formCode": "volitional",
+          "formLabel": "意向形（吧/打算）",
+          "kanji": "遊ぼう",
+          "reading": "あそぼう",
+          "ruleNote": "五段词尾「ぶ」变オ段「ぼ」+ う"
+        },
+        {
+          "formCode": "passive",
+          "formLabel": "被动形（被…）",
+          "kanji": "遊ばれる",
+          "reading": "あそばれる",
+          "ruleNote": "五段词尾「ぶ」变ア段「ば」+ れる"
+        },
+        {
+          "formCode": "causative",
+          "formLabel": "使役形（让…）",
+          "kanji": "遊ばせる",
+          "reading": "あそばせる",
+          "ruleNote": "五段词尾「ぶ」变ア段「ば」+ せる"
+        },
+        {
+          "formCode": "conditional",
+          "formLabel": "假定形（如果…ば）",
+          "kanji": "遊べば",
+          "reading": "あそべば",
+          "ruleNote": "五段词尾「ぶ」变エ段「べ」+ ば"
+        }
+      ]
+    },
+    {
+      "id": "conj-yomu",
+      "kanji": "読む",
+      "reading": "よむ",
+      "meaning": "阅读",
+      "group": "godan",
+      "groupLabel": "五段动词（む尾）",
+      "level": "N5",
+      "pitchAccent": 1,
+      "forms": [
+        {
+          "formCode": "polite",
+          "formLabel": "ます形（敬体）",
+          "kanji": "読みます",
+          "reading": "よみます",
+          "ruleNote": "五段词尾「む」变イ段「み」+ ます"
+        },
+        {
+          "formCode": "te",
+          "formLabel": "て形（连接/请求）",
+          "kanji": "読んで",
+          "reading": "よんで",
+          "ruleNote": "む尾发生拨音便：む → んで / んだ"
+        },
+        {
+          "formCode": "nai",
+          "formLabel": "ない形（简体否定）",
+          "kanji": "読まない",
+          "reading": "よまない",
+          "ruleNote": "五段词尾「む」变ア段「ま」+ ない"
+        },
+        {
+          "formCode": "ta",
+          "formLabel": "た形（简体过去）",
+          "kanji": "読んだ",
+          "reading": "よんだ",
+          "ruleNote": "む尾发生拨音便：む → んで / んだ"
+        },
+        {
+          "formCode": "potential",
+          "formLabel": "可能形（能/会）",
+          "kanji": "読める",
+          "reading": "よめる",
+          "ruleNote": "五段词尾「む」变エ段「め」+ る"
+        },
+        {
+          "formCode": "volitional",
+          "formLabel": "意向形（吧/打算）",
+          "kanji": "読もう",
+          "reading": "よもう",
+          "ruleNote": "五段词尾「む」变オ段「も」+ う"
+        },
+        {
+          "formCode": "passive",
+          "formLabel": "被动形（被…）",
+          "kanji": "読まれる",
+          "reading": "よまれる",
+          "ruleNote": "五段词尾「む」变ア段「ま」+ れる"
+        },
+        {
+          "formCode": "causative",
+          "formLabel": "使役形（让…）",
+          "kanji": "読ませる",
+          "reading": "よませる",
+          "ruleNote": "五段词尾「む」变ア段「ま」+ せる"
+        },
+        {
+          "formCode": "conditional",
+          "formLabel": "假定形（如果…ば）",
+          "kanji": "読めば",
+          "reading": "よめば",
+          "ruleNote": "五段词尾「む」变エ段「め」+ ば"
+        }
+      ]
+    },
+    {
+      "id": "conj-nomu",
+      "kanji": "飲む",
+      "reading": "のむ",
+      "meaning": "喝",
+      "group": "godan",
+      "groupLabel": "五段动词（む尾）",
+      "level": "N5",
+      "pitchAccent": 1,
+      "forms": [
+        {
+          "formCode": "polite",
+          "formLabel": "ます形（敬体）",
+          "kanji": "飲みます",
+          "reading": "のみます",
+          "ruleNote": "五段词尾「む」变イ段「み」+ ます"
+        },
+        {
+          "formCode": "te",
+          "formLabel": "て形（连接/请求）",
+          "kanji": "飲んで",
+          "reading": "のんで",
+          "ruleNote": "む尾发生拨音便：む → んで / んだ"
+        },
+        {
+          "formCode": "nai",
+          "formLabel": "ない形（简体否定）",
+          "kanji": "飲まない",
+          "reading": "のまない",
+          "ruleNote": "五段词尾「む」变ア段「ま」+ ない"
+        },
+        {
+          "formCode": "ta",
+          "formLabel": "た形（简体过去）",
+          "kanji": "飲んだ",
+          "reading": "のんだ",
+          "ruleNote": "む尾发生拨音便：む → んで / んだ"
+        },
+        {
+          "formCode": "potential",
+          "formLabel": "可能形（能/会）",
+          "kanji": "飲める",
+          "reading": "のめる",
+          "ruleNote": "五段词尾「む」变エ段「め」+ る"
+        },
+        {
+          "formCode": "volitional",
+          "formLabel": "意向形（吧/打算）",
+          "kanji": "飲もう",
+          "reading": "のもう",
+          "ruleNote": "五段词尾「む」变オ段「も」+ う"
+        },
+        {
+          "formCode": "passive",
+          "formLabel": "被动形（被…）",
+          "kanji": "飲まれる",
+          "reading": "のまれる",
+          "ruleNote": "五段词尾「む」变ア段「ま」+ れる"
+        },
+        {
+          "formCode": "causative",
+          "formLabel": "使役形（让…）",
+          "kanji": "飲ませる",
+          "reading": "のませる",
+          "ruleNote": "五段词尾「む」变ア段「ま」+ せる"
+        },
+        {
+          "formCode": "conditional",
+          "formLabel": "假定形（如果…ば）",
+          "kanji": "飲めば",
+          "reading": "のめば",
+          "ruleNote": "五段词尾「む」变エ段「め」+ ば"
+        }
+      ]
+    },
+    {
+      "id": "conj-kaeru",
+      "kanji": "帰る",
+      "reading": "かえる",
+      "meaning": "回家 / 归来",
+      "group": "godan",
+      "groupLabel": "五段动词（る尾）",
+      "level": "N5",
+      "pitchAccent": 1,
+      "forms": [
+        {
+          "formCode": "polite",
+          "formLabel": "ます形（敬体）",
+          "kanji": "帰ります",
+          "reading": "かえります",
+          "ruleNote": "五段词尾「る」变イ段「り」+ ます"
+        },
+        {
+          "formCode": "te",
+          "formLabel": "て形（连接/请求）",
+          "kanji": "帰って",
+          "reading": "かえって",
+          "ruleNote": "五段る尾发生促音便：る → って / った（勿按一段动词直接去る）"
+        },
+        {
+          "formCode": "nai",
+          "formLabel": "ない形（简体否定）",
+          "kanji": "帰らない",
+          "reading": "かえらない",
+          "ruleNote": "五段词尾「る」变ア段「ら」+ ない"
+        },
+        {
+          "formCode": "ta",
+          "formLabel": "た形（简体过去）",
+          "kanji": "帰った",
+          "reading": "かえった",
+          "ruleNote": "五段る尾发生促音便：る → って / った（勿按一段动词直接去る）"
+        },
+        {
+          "formCode": "potential",
+          "formLabel": "可能形（能/会）",
+          "kanji": "帰れる",
+          "reading": "かえれる",
+          "ruleNote": "五段词尾「る」变エ段「れ」+ る"
+        },
+        {
+          "formCode": "volitional",
+          "formLabel": "意向形（吧/打算）",
+          "kanji": "帰ろう",
+          "reading": "かえろう",
+          "ruleNote": "五段词尾「る」变オ段「ろ」+ う"
+        },
+        {
+          "formCode": "passive",
+          "formLabel": "被动形（被…）",
+          "kanji": "帰られる",
+          "reading": "かえられる",
+          "ruleNote": "五段词尾「る」变ア段「ら」+ れる"
+        },
+        {
+          "formCode": "causative",
+          "formLabel": "使役形（让…）",
+          "kanji": "帰らせる",
+          "reading": "かえらせる",
+          "ruleNote": "五段词尾「る」变ア段「ら」+ せる"
+        },
+        {
+          "formCode": "conditional",
+          "formLabel": "假定形（如果…ば）",
+          "kanji": "帰れば",
+          "reading": "かえれば",
+          "ruleNote": "五段词尾「る」变エ段「れ」+ ば"
+        }
+      ]
+    },
+    {
+      "id": "conj-hashiru",
+      "kanji": "走る",
+      "reading": "はしる",
+      "meaning": "奔跑",
+      "group": "godan",
+      "groupLabel": "五段动词（る尾）",
+      "level": "N5",
+      "pitchAccent": 2,
+      "forms": [
+        {
+          "formCode": "polite",
+          "formLabel": "ます形（敬体）",
+          "kanji": "走ります",
+          "reading": "はしります",
+          "ruleNote": "五段词尾「る」变イ段「り」+ ます"
+        },
+        {
+          "formCode": "te",
+          "formLabel": "て形（连接/请求）",
+          "kanji": "走って",
+          "reading": "はしって",
+          "ruleNote": "五段る尾发生促音便：る → って / った（勿按一段动词直接去る）"
+        },
+        {
+          "formCode": "nai",
+          "formLabel": "ない形（简体否定）",
+          "kanji": "走らない",
+          "reading": "はしらない",
+          "ruleNote": "五段词尾「る」变ア段「ら」+ ない"
+        },
+        {
+          "formCode": "ta",
+          "formLabel": "た形（简体过去）",
+          "kanji": "走った",
+          "reading": "はしった",
+          "ruleNote": "五段る尾发生促音便：る → って / った（勿按一段动词直接去る）"
+        },
+        {
+          "formCode": "potential",
+          "formLabel": "可能形（能/会）",
+          "kanji": "走れる",
+          "reading": "はしれる",
+          "ruleNote": "五段词尾「る」变エ段「れ」+ る"
+        },
+        {
+          "formCode": "volitional",
+          "formLabel": "意向形（吧/打算）",
+          "kanji": "走ろう",
+          "reading": "はしろう",
+          "ruleNote": "五段词尾「る」变オ段「ろ」+ う"
+        },
+        {
+          "formCode": "passive",
+          "formLabel": "被动形（被…）",
+          "kanji": "走られる",
+          "reading": "はしられる",
+          "ruleNote": "五段词尾「る」变ア段「ら」+ れる"
+        },
+        {
+          "formCode": "causative",
+          "formLabel": "使役形（让…）",
+          "kanji": "走らせる",
+          "reading": "はしらせる",
+          "ruleNote": "五段词尾「る」变ア段「ら」+ せる"
+        },
+        {
+          "formCode": "conditional",
+          "formLabel": "假定形（如果…ば）",
+          "kanji": "走れば",
+          "reading": "はしれば",
+          "ruleNote": "五段词尾「る」变エ段「れ」+ ば"
+        }
+      ]
+    },
+    {
+      "id": "conj-tsukuru",
+      "kanji": "作る",
+      "reading": "つくる",
+      "meaning": "制作",
+      "group": "godan",
+      "groupLabel": "五段动词（る尾）",
+      "level": "N5",
+      "pitchAccent": 2,
+      "forms": [
+        {
+          "formCode": "polite",
+          "formLabel": "ます形（敬体）",
+          "kanji": "作ります",
+          "reading": "つくります",
+          "ruleNote": "五段词尾「る」变イ段「り」+ ます"
+        },
+        {
+          "formCode": "te",
+          "formLabel": "て形（连接/请求）",
+          "kanji": "作って",
+          "reading": "つくって",
+          "ruleNote": "五段る尾发生促音便：る → って / った（勿按一段动词直接去る）"
+        },
+        {
+          "formCode": "nai",
+          "formLabel": "ない形（简体否定）",
+          "kanji": "作らない",
+          "reading": "つくらない",
+          "ruleNote": "五段词尾「る」变ア段「ら」+ ない"
+        },
+        {
+          "formCode": "ta",
+          "formLabel": "た形（简体过去）",
+          "kanji": "作った",
+          "reading": "つくった",
+          "ruleNote": "五段る尾发生促音便：る → って / った（勿按一段动词直接去る）"
+        },
+        {
+          "formCode": "potential",
+          "formLabel": "可能形（能/会）",
+          "kanji": "作れる",
+          "reading": "つくれる",
+          "ruleNote": "五段词尾「る」变エ段「れ」+ る"
+        },
+        {
+          "formCode": "volitional",
+          "formLabel": "意向形（吧/打算）",
+          "kanji": "作ろう",
+          "reading": "つくろう",
+          "ruleNote": "五段词尾「る」变オ段「ろ」+ う"
+        },
+        {
+          "formCode": "passive",
+          "formLabel": "被动形（被…）",
+          "kanji": "作られる",
+          "reading": "つくられる",
+          "ruleNote": "五段词尾「る」变ア段「ら」+ れる"
+        },
+        {
+          "formCode": "causative",
+          "formLabel": "使役形（让…）",
+          "kanji": "作らせる",
+          "reading": "つくらせる",
+          "ruleNote": "五段词尾「る」变ア段「ら」+ せる"
+        },
+        {
+          "formCode": "conditional",
+          "formLabel": "假定形（如果…ば）",
+          "kanji": "作れば",
+          "reading": "つくれば",
+          "ruleNote": "五段词尾「る」变エ段「れ」+ ば"
+        }
+      ]
+    },
+    {
+      "id": "conj-taberu",
+      "kanji": "食べる",
+      "reading": "たべる",
+      "meaning": "吃",
+      "group": "ichidan",
+      "groupLabel": "一段动词",
+      "level": "N5",
+      "pitchAccent": 2,
+      "forms": [
+        {
+          "formCode": "polite",
+          "formLabel": "ます形（敬体）",
+          "kanji": "食べます",
+          "reading": "たべます",
+          "ruleNote": "一段动词直接去掉词尾「る」+ ます"
+        },
+        {
+          "formCode": "te",
+          "formLabel": "て形（连接/请求）",
+          "kanji": "食べて",
+          "reading": "たべて",
+          "ruleNote": "一段动词直接去掉词尾「る」+ て"
+        },
+        {
+          "formCode": "nai",
+          "formLabel": "ない形（简体否定）",
+          "kanji": "食べない",
+          "reading": "たべない",
+          "ruleNote": "一段动词直接去掉词尾「る」+ ない"
+        },
+        {
+          "formCode": "ta",
+          "formLabel": "た形（简体过去）",
+          "kanji": "食べた",
+          "reading": "たべた",
+          "ruleNote": "一段动词直接去掉词尾「る」+ た"
+        },
+        {
+          "formCode": "potential",
+          "formLabel": "可能形（能/会）",
+          "kanji": "食べられる",
+          "reading": "たべられる",
+          "ruleNote": "一段动词去掉「る」+ られる"
+        },
+        {
+          "formCode": "volitional",
+          "formLabel": "意向形（吧/打算）",
+          "kanji": "食べよう",
+          "reading": "たべよう",
+          "ruleNote": "一段动词去掉「る」+ よう"
+        },
+        {
+          "formCode": "passive",
+          "formLabel": "被动形（被…）",
+          "kanji": "食べられる",
+          "reading": "たべられる",
+          "ruleNote": "一段动词去掉「る」+ られる"
+        },
+        {
+          "formCode": "causative",
+          "formLabel": "使役形（让…）",
+          "kanji": "食べさせる",
+          "reading": "たべさせる",
+          "ruleNote": "一段动词去掉「る」+ させる"
+        },
+        {
+          "formCode": "conditional",
+          "formLabel": "假定形（如果…ば）",
+          "kanji": "食べれば",
+          "reading": "たべれば",
+          "ruleNote": "一段动词去掉「る」+ れば"
+        }
+      ]
+    },
+    {
+      "id": "conj-miru",
+      "kanji": "見る",
+      "reading": "みる",
+      "meaning": "看",
+      "group": "ichidan",
+      "groupLabel": "一段动词",
+      "level": "N5",
+      "pitchAccent": 1,
+      "forms": [
+        {
+          "formCode": "polite",
+          "formLabel": "ます形（敬体）",
+          "kanji": "見ます",
+          "reading": "みます",
+          "ruleNote": "一段动词直接去掉词尾「る」+ ます"
+        },
+        {
+          "formCode": "te",
+          "formLabel": "て形（连接/请求）",
+          "kanji": "見て",
+          "reading": "みて",
+          "ruleNote": "一段动词直接去掉词尾「る」+ て"
+        },
+        {
+          "formCode": "nai",
+          "formLabel": "ない形（简体否定）",
+          "kanji": "見ない",
+          "reading": "みない",
+          "ruleNote": "一段动词直接去掉词尾「る」+ ない"
+        },
+        {
+          "formCode": "ta",
+          "formLabel": "た形（简体过去）",
+          "kanji": "見た",
+          "reading": "みた",
+          "ruleNote": "一段动词直接去掉词尾「る」+ た"
+        },
+        {
+          "formCode": "potential",
+          "formLabel": "可能形（能/会）",
+          "kanji": "見られる",
+          "reading": "みられる",
+          "ruleNote": "一段动词去掉「る」+ られる"
+        },
+        {
+          "formCode": "volitional",
+          "formLabel": "意向形（吧/打算）",
+          "kanji": "見よう",
+          "reading": "みよう",
+          "ruleNote": "一段动词去掉「る」+ よう"
+        },
+        {
+          "formCode": "passive",
+          "formLabel": "被动形（被…）",
+          "kanji": "見られる",
+          "reading": "みられる",
+          "ruleNote": "一段动词去掉「る」+ られる"
+        },
+        {
+          "formCode": "causative",
+          "formLabel": "使役形（让…）",
+          "kanji": "見させる",
+          "reading": "みさせる",
+          "ruleNote": "一段动词去掉「る」+ させる"
+        },
+        {
+          "formCode": "conditional",
+          "formLabel": "假定形（如果…ば）",
+          "kanji": "見れば",
+          "reading": "みれば",
+          "ruleNote": "一段动词去掉「る」+ れば"
+        }
+      ]
+    },
+    {
+      "id": "conj-okiru",
+      "kanji": "起きる",
+      "reading": "おきる",
+      "meaning": "起床",
+      "group": "ichidan",
+      "groupLabel": "一段动词",
+      "level": "N5",
+      "pitchAccent": 2,
+      "forms": [
+        {
+          "formCode": "polite",
+          "formLabel": "ます形（敬体）",
+          "kanji": "起きます",
+          "reading": "おきます",
+          "ruleNote": "一段动词直接去掉词尾「る」+ ます"
+        },
+        {
+          "formCode": "te",
+          "formLabel": "て形（连接/请求）",
+          "kanji": "起きて",
+          "reading": "おきて",
+          "ruleNote": "一段动词直接去掉词尾「る」+ て"
+        },
+        {
+          "formCode": "nai",
+          "formLabel": "ない形（简体否定）",
+          "kanji": "起きない",
+          "reading": "おきない",
+          "ruleNote": "一段动词直接去掉词尾「る」+ ない"
+        },
+        {
+          "formCode": "ta",
+          "formLabel": "た形（简体过去）",
+          "kanji": "起きた",
+          "reading": "おきた",
+          "ruleNote": "一段动词直接去掉词尾「る」+ た"
+        },
+        {
+          "formCode": "potential",
+          "formLabel": "可能形（能/会）",
+          "kanji": "起きられる",
+          "reading": "おきられる",
+          "ruleNote": "一段动词去掉「る」+ られる"
+        },
+        {
+          "formCode": "volitional",
+          "formLabel": "意向形（吧/打算）",
+          "kanji": "起きよう",
+          "reading": "おきよう",
+          "ruleNote": "一段动词去掉「る」+ よう"
+        },
+        {
+          "formCode": "passive",
+          "formLabel": "被动形（被…）",
+          "kanji": "起きられる",
+          "reading": "おきられる",
+          "ruleNote": "一段动词去掉「る」+ られる"
+        },
+        {
+          "formCode": "causative",
+          "formLabel": "使役形（让…）",
+          "kanji": "起きさせる",
+          "reading": "おきさせる",
+          "ruleNote": "一段动词去掉「る」+ させる"
+        },
+        {
+          "formCode": "conditional",
+          "formLabel": "假定形（如果…ば）",
+          "kanji": "起きれば",
+          "reading": "おきれば",
+          "ruleNote": "一段动词去掉「る」+ れば"
+        }
+      ]
+    },
+    {
+      "id": "conj-neru",
+      "kanji": "寝る",
+      "reading": "ねる",
+      "meaning": "睡觉",
+      "group": "ichidan",
+      "groupLabel": "一段动词",
+      "level": "N5",
+      "pitchAccent": 0,
+      "forms": [
+        {
+          "formCode": "polite",
+          "formLabel": "ます形（敬体）",
+          "kanji": "寝ます",
+          "reading": "ねます",
+          "ruleNote": "一段动词直接去掉词尾「る」+ ます"
+        },
+        {
+          "formCode": "te",
+          "formLabel": "て形（连接/请求）",
+          "kanji": "寝て",
+          "reading": "ねて",
+          "ruleNote": "一段动词直接去掉词尾「る」+ て"
+        },
+        {
+          "formCode": "nai",
+          "formLabel": "ない形（简体否定）",
+          "kanji": "寝ない",
+          "reading": "ねない",
+          "ruleNote": "一段动词直接去掉词尾「る」+ ない"
+        },
+        {
+          "formCode": "ta",
+          "formLabel": "た形（简体过去）",
+          "kanji": "寝た",
+          "reading": "ねた",
+          "ruleNote": "一段动词直接去掉词尾「る」+ た"
+        },
+        {
+          "formCode": "potential",
+          "formLabel": "可能形（能/会）",
+          "kanji": "寝られる",
+          "reading": "ねられる",
+          "ruleNote": "一段动词去掉「る」+ られる"
+        },
+        {
+          "formCode": "volitional",
+          "formLabel": "意向形（吧/打算）",
+          "kanji": "寝よう",
+          "reading": "ねよう",
+          "ruleNote": "一段动词去掉「る」+ よう"
+        },
+        {
+          "formCode": "passive",
+          "formLabel": "被动形（被…）",
+          "kanji": "寝られる",
+          "reading": "ねられる",
+          "ruleNote": "一段动词去掉「る」+ られる"
+        },
+        {
+          "formCode": "causative",
+          "formLabel": "使役形（让…）",
+          "kanji": "寝させる",
+          "reading": "ねさせる",
+          "ruleNote": "一段动词去掉「る」+ させる"
+        },
+        {
+          "formCode": "conditional",
+          "formLabel": "假定形（如果…ば）",
+          "kanji": "寝れば",
+          "reading": "ねれば",
+          "ruleNote": "一段动词去掉「る」+ れば"
+        }
+      ]
+    },
+    {
+      "id": "conj-oshieru",
+      "kanji": "教える",
+      "reading": "おしえる",
+      "meaning": "教 / 告诉",
+      "group": "ichidan",
+      "groupLabel": "一段动词",
+      "level": "N5",
+      "pitchAccent": 0,
+      "forms": [
+        {
+          "formCode": "polite",
+          "formLabel": "ます形（敬体）",
+          "kanji": "教えます",
+          "reading": "おしえます",
+          "ruleNote": "一段动词直接去掉词尾「る」+ ます"
+        },
+        {
+          "formCode": "te",
+          "formLabel": "て形（连接/请求）",
+          "kanji": "教えて",
+          "reading": "おしえて",
+          "ruleNote": "一段动词直接去掉词尾「る」+ て"
+        },
+        {
+          "formCode": "nai",
+          "formLabel": "ない形（简体否定）",
+          "kanji": "教えない",
+          "reading": "おしえない",
+          "ruleNote": "一段动词直接去掉词尾「る」+ ない"
+        },
+        {
+          "formCode": "ta",
+          "formLabel": "た形（简体过去）",
+          "kanji": "教えた",
+          "reading": "おしえた",
+          "ruleNote": "一段动词直接去掉词尾「る」+ た"
+        },
+        {
+          "formCode": "potential",
+          "formLabel": "可能形（能/会）",
+          "kanji": "教えられる",
+          "reading": "おしえられる",
+          "ruleNote": "一段动词去掉「る」+ られる"
+        },
+        {
+          "formCode": "volitional",
+          "formLabel": "意向形（吧/打算）",
+          "kanji": "教えよう",
+          "reading": "おしえよう",
+          "ruleNote": "一段动词去掉「る」+ よう"
+        },
+        {
+          "formCode": "passive",
+          "formLabel": "被动形（被…）",
+          "kanji": "教えられる",
+          "reading": "おしえられる",
+          "ruleNote": "一段动词去掉「る」+ られる"
+        },
+        {
+          "formCode": "causative",
+          "formLabel": "使役形（让…）",
+          "kanji": "教えさせる",
+          "reading": "おしえさせる",
+          "ruleNote": "一段动词去掉「る」+ させる"
+        },
+        {
+          "formCode": "conditional",
+          "formLabel": "假定形（如果…ば）",
+          "kanji": "教えれば",
+          "reading": "おしえれば",
+          "ruleNote": "一段动词去掉「る」+ れば"
+        }
+      ]
+    },
+    {
+      "id": "conj-wasureru",
+      "kanji": "忘れる",
+      "reading": "わすれる",
+      "meaning": "忘记",
+      "group": "ichidan",
+      "groupLabel": "一段动词",
+      "level": "N4",
+      "pitchAccent": 0,
+      "forms": [
+        {
+          "formCode": "polite",
+          "formLabel": "ます形（敬体）",
+          "kanji": "忘れます",
+          "reading": "わすれます",
+          "ruleNote": "一段动词直接去掉词尾「る」+ ます"
+        },
+        {
+          "formCode": "te",
+          "formLabel": "て形（连接/请求）",
+          "kanji": "忘れて",
+          "reading": "わすれて",
+          "ruleNote": "一段动词直接去掉词尾「る」+ て"
+        },
+        {
+          "formCode": "nai",
+          "formLabel": "ない形（简体否定）",
+          "kanji": "忘れない",
+          "reading": "わすれない",
+          "ruleNote": "一段动词直接去掉词尾「る」+ ない"
+        },
+        {
+          "formCode": "ta",
+          "formLabel": "た形（简体过去）",
+          "kanji": "忘れた",
+          "reading": "わすれた",
+          "ruleNote": "一段动词直接去掉词尾「る」+ た"
+        },
+        {
+          "formCode": "potential",
+          "formLabel": "可能形（能/会）",
+          "kanji": "忘れられる",
+          "reading": "わすれられる",
+          "ruleNote": "一段动词去掉「る」+ られる"
+        },
+        {
+          "formCode": "volitional",
+          "formLabel": "意向形（吧/打算）",
+          "kanji": "忘れよう",
+          "reading": "わすれよう",
+          "ruleNote": "一段动词去掉「る」+ よう"
+        },
+        {
+          "formCode": "passive",
+          "formLabel": "被动形（被…）",
+          "kanji": "忘れられる",
+          "reading": "わすれられる",
+          "ruleNote": "一段动词去掉「る」+ られる"
+        },
+        {
+          "formCode": "causative",
+          "formLabel": "使役形（让…）",
+          "kanji": "忘れさせる",
+          "reading": "わすれさせる",
+          "ruleNote": "一段动词去掉「る」+ させる"
+        },
+        {
+          "formCode": "conditional",
+          "formLabel": "假定形（如果…ば）",
+          "kanji": "忘れれば",
+          "reading": "わすれれば",
+          "ruleNote": "一段动词去掉「る」+ れば"
+        }
+      ]
+    },
+    {
+      "id": "conj-suru",
+      "kanji": "する",
+      "reading": "する",
+      "meaning": "做",
+      "group": "irregular",
+      "groupLabel": "サ变动词（不规则）",
+      "level": "N5",
+      "pitchAccent": 0,
+      "forms": [
+        {
+          "formCode": "polite",
+          "formLabel": "ます形（敬体）",
+          "kanji": "します",
+          "reading": "します",
+          "ruleNote": "サ变动词：する → します"
+        },
+        {
+          "formCode": "te",
+          "formLabel": "て形（连接/请求）",
+          "kanji": "して",
+          "reading": "して",
+          "ruleNote": "サ变动词：する → して"
+        },
+        {
+          "formCode": "nai",
+          "formLabel": "ない形（简体否定）",
+          "kanji": "しない",
+          "reading": "しない",
+          "ruleNote": "サ变动词：する → しない"
+        },
+        {
+          "formCode": "ta",
+          "formLabel": "た形（简体过去）",
+          "kanji": "した",
+          "reading": "した",
+          "ruleNote": "サ变动词：する → した"
+        },
+        {
+          "formCode": "potential",
+          "formLabel": "可能形（能/会）",
+          "kanji": "できる",
+          "reading": "できる",
+          "ruleNote": "特记！する 的可能形是「できる」"
+        },
+        {
+          "formCode": "volitional",
+          "formLabel": "意向形（吧/打算）",
+          "kanji": "しよう",
+          "reading": "しよう",
+          "ruleNote": "サ变动词：する → しよう"
+        },
+        {
+          "formCode": "passive",
+          "formLabel": "被动形（被…）",
+          "kanji": "される",
+          "reading": "される",
+          "ruleNote": "サ变动词：する → される"
+        },
+        {
+          "formCode": "causative",
+          "formLabel": "使役形（让…）",
+          "kanji": "させる",
+          "reading": "させる",
+          "ruleNote": "サ变动词：する → させる"
+        },
+        {
+          "formCode": "conditional",
+          "formLabel": "假定形（如果…ば）",
+          "kanji": "すれば",
+          "reading": "すれば",
+          "ruleNote": "サ变动词：する → すれば"
+        }
+      ]
+    },
+    {
+      "id": "conj-benkyousuru",
+      "kanji": "勉強する",
+      "reading": "べんきょうする",
+      "meaning": "学习",
+      "group": "irregular",
+      "groupLabel": "サ变动词（不规则）",
+      "level": "N5",
+      "pitchAccent": 0,
+      "forms": [
+        {
+          "formCode": "polite",
+          "formLabel": "ます形（敬体）",
+          "kanji": "勉強します",
+          "reading": "べんきょうします",
+          "ruleNote": "サ变动词：する → します"
+        },
+        {
+          "formCode": "te",
+          "formLabel": "て形（连接/请求）",
+          "kanji": "勉強して",
+          "reading": "べんきょうして",
+          "ruleNote": "サ变动词：する → して"
+        },
+        {
+          "formCode": "nai",
+          "formLabel": "ない形（简体否定）",
+          "kanji": "勉強しない",
+          "reading": "べんきょうしない",
+          "ruleNote": "サ变动词：する → しない"
+        },
+        {
+          "formCode": "ta",
+          "formLabel": "た形（简体过去）",
+          "kanji": "勉強した",
+          "reading": "べんきょうした",
+          "ruleNote": "サ变动词：する → した"
+        },
+        {
+          "formCode": "potential",
+          "formLabel": "可能形（能/会）",
+          "kanji": "勉強できる",
+          "reading": "べんきょうできる",
+          "ruleNote": "特记！する 的可能形是「できる」"
+        },
+        {
+          "formCode": "volitional",
+          "formLabel": "意向形（吧/打算）",
+          "kanji": "勉強しよう",
+          "reading": "べんきょうしよう",
+          "ruleNote": "サ变动词：する → しよう"
+        },
+        {
+          "formCode": "passive",
+          "formLabel": "被动形（被…）",
+          "kanji": "勉強される",
+          "reading": "べんきょうされる",
+          "ruleNote": "サ变动词：する → される"
+        },
+        {
+          "formCode": "causative",
+          "formLabel": "使役形（让…）",
+          "kanji": "勉強させる",
+          "reading": "べんきょうさせる",
+          "ruleNote": "サ变动词：する → させる"
+        },
+        {
+          "formCode": "conditional",
+          "formLabel": "假定形（如果…ば）",
+          "kanji": "勉強すれば",
+          "reading": "べんきょうすれば",
+          "ruleNote": "サ变动词：する → すれば"
+        }
+      ]
+    },
+    {
+      "id": "conj-kuru",
+      "kanji": "来る",
+      "reading": "くる",
+      "meaning": "来",
+      "group": "irregular",
+      "groupLabel": "カ变动词（不规则）",
+      "level": "N5",
+      "pitchAccent": 1,
+      "forms": [
+        {
+          "formCode": "polite",
+          "formLabel": "ます形（敬体）",
+          "kanji": "来ます",
+          "reading": "きます",
+          "ruleNote": "カ变动词注意读音变化：来る(くる) → 来ます(きます)"
+        },
+        {
+          "formCode": "te",
+          "formLabel": "て形（连接/请求）",
+          "kanji": "来て",
+          "reading": "きて",
+          "ruleNote": "来る(くる) → 来て(きて)"
+        },
+        {
+          "formCode": "nai",
+          "formLabel": "ない形（简体否定）",
+          "kanji": "来ない",
+          "reading": "こない",
+          "ruleNote": "易错点！来る 的ない形读作「こない」(ko-nai)"
+        },
+        {
+          "formCode": "ta",
+          "formLabel": "た形（简体过去）",
+          "kanji": "来た",
+          "reading": "きた",
+          "ruleNote": "来る(くる) → 来た(きた)"
+        },
+        {
+          "formCode": "potential",
+          "formLabel": "可能形（能/会）",
+          "kanji": "来られる",
+          "reading": "こられる",
+          "ruleNote": "来る 的可能形读作「こられる」"
+        },
+        {
+          "formCode": "volitional",
+          "formLabel": "意向形（吧/打算）",
+          "kanji": "来よう",
+          "reading": "こよう",
+          "ruleNote": "来る 的意向形读作「こよう」"
+        },
+        {
+          "formCode": "passive",
+          "formLabel": "被动形（被…）",
+          "kanji": "来られる",
+          "reading": "こられる",
+          "ruleNote": "来る 的被动形读作「こられる」"
+        },
+        {
+          "formCode": "causative",
+          "formLabel": "使役形（让…）",
+          "kanji": "来させる",
+          "reading": "こさせる",
+          "ruleNote": "来る 的使役形读作「こさせる」"
+        },
+        {
+          "formCode": "conditional",
+          "formLabel": "假定形（如果…ば）",
+          "kanji": "来れば",
+          "reading": "くれば",
+          "ruleNote": "来る 的假定形读作「くれば」"
+        }
+      ]
+    },
+    {
+      "id": "conj-takai",
+      "kanji": "高い",
+      "reading": "たかい",
+      "meaning": "高的 / 贵的",
+      "group": "i_adj",
+      "groupLabel": "い形容词",
+      "level": "N5",
+      "pitchAccent": 2,
+      "forms": [
+        {
+          "formCode": "polite",
+          "formLabel": "敬体肯定",
+          "kanji": "高いです",
+          "reading": "たかいです",
+          "ruleNote": "い形容词直接 + です"
+        },
+        {
+          "formCode": "nai",
+          "formLabel": "ない形（否定）",
+          "kanji": "高くない",
+          "reading": "たかくない",
+          "ruleNote": "い形容词去掉词尾「い」：+ くない"
+        },
+        {
+          "formCode": "ta",
+          "formLabel": "た形（过去肯定）",
+          "kanji": "高かった",
+          "reading": "たかかった",
+          "ruleNote": "い形容词去掉词尾「い」：+ かった"
+        },
+        {
+          "formCode": "te",
+          "formLabel": "て形（并列/原因）",
+          "kanji": "高くて",
+          "reading": "たかくて",
+          "ruleNote": "い形容词去掉词尾「い」：+ くて"
+        },
+        {
+          "formCode": "conditional",
+          "formLabel": "假定形（如果…）",
+          "kanji": "高ければ",
+          "reading": "たかければ",
+          "ruleNote": "い形容词去掉词尾「い」：+ ければ"
+        }
+      ]
+    },
+    {
+      "id": "conj-isogashii",
+      "kanji": "忙しい",
+      "reading": "いそがしい",
+      "meaning": "忙碌的",
+      "group": "i_adj",
+      "groupLabel": "い形容词",
+      "level": "N5",
+      "pitchAccent": 4,
+      "forms": [
+        {
+          "formCode": "polite",
+          "formLabel": "敬体肯定",
+          "kanji": "忙しいです",
+          "reading": "いそがしいです",
+          "ruleNote": "い形容词直接 + です"
+        },
+        {
+          "formCode": "nai",
+          "formLabel": "ない形（否定）",
+          "kanji": "忙しくない",
+          "reading": "いそがしくない",
+          "ruleNote": "い形容词去掉词尾「い」：+ くない"
+        },
+        {
+          "formCode": "ta",
+          "formLabel": "た形（过去肯定）",
+          "kanji": "忙しかった",
+          "reading": "いそがしかった",
+          "ruleNote": "い形容词去掉词尾「い」：+ かった"
+        },
+        {
+          "formCode": "te",
+          "formLabel": "て形（并列/原因）",
+          "kanji": "忙しくて",
+          "reading": "いそがしくて",
+          "ruleNote": "い形容词去掉词尾「い」：+ くて"
+        },
+        {
+          "formCode": "conditional",
+          "formLabel": "假定形（如果…）",
+          "kanji": "忙しければ",
+          "reading": "いそがしければ",
+          "ruleNote": "い形容词去掉词尾「い」：+ ければ"
+        }
+      ]
+    },
+    {
+      "id": "conj-ii",
+      "kanji": "いい",
+      "reading": "いい",
+      "meaning": "好的",
+      "group": "i_adj",
+      "groupLabel": "い形容词（特例）",
+      "level": "N5",
+      "pitchAccent": 1,
+      "forms": [
+        {
+          "formCode": "polite",
+          "formLabel": "敬体肯定",
+          "kanji": "いいです",
+          "reading": "いいです",
+          "ruleNote": "い形容词直接 + です"
+        },
+        {
+          "formCode": "nai",
+          "formLabel": "ない形（否定）",
+          "kanji": "よくない",
+          "reading": "よくない",
+          "ruleNote": "特例！「いい」变形时必须还原为「よい」词干「よ-」：+ くない"
+        },
+        {
+          "formCode": "ta",
+          "formLabel": "た形（过去肯定）",
+          "kanji": "よかった",
+          "reading": "よかった",
+          "ruleNote": "特例！「いい」变形时必须还原为「よい」词干「よ-」：+ かった"
+        },
+        {
+          "formCode": "te",
+          "formLabel": "て形（并列/原因）",
+          "kanji": "よくて",
+          "reading": "よくて",
+          "ruleNote": "特例！「いい」变形时必须还原为「よい」词干「よ-」：+ くて"
+        },
+        {
+          "formCode": "conditional",
+          "formLabel": "假定形（如果…）",
+          "kanji": "よければ",
+          "reading": "よければ",
+          "ruleNote": "特例！「いい」变形时必须还原为「よい」词干「よ-」：+ ければ"
+        }
+      ]
+    },
+    {
+      "id": "conj-shizuka",
+      "kanji": "静か",
+      "reading": "しずか",
+      "meaning": "安静的",
+      "group": "na_adj",
+      "groupLabel": "な形容词",
+      "level": "N5",
+      "pitchAccent": 1,
+      "forms": [
+        {
+          "formCode": "polite",
+          "formLabel": "敬体肯定",
+          "kanji": "静かです",
+          "reading": "しずかです",
+          "ruleNote": "な形容词词干 + です"
+        },
+        {
+          "formCode": "nai",
+          "formLabel": "ない形（否定）",
+          "kanji": "静かじゃない",
+          "reading": "しずかじゃない",
+          "ruleNote": "な形容词词干 + じゃない（或ではない）"
+        },
+        {
+          "formCode": "ta",
+          "formLabel": "た形（过去肯定）",
+          "kanji": "静かだった",
+          "reading": "しずかだった",
+          "ruleNote": "な形容词词干 + だった"
+        },
+        {
+          "formCode": "te",
+          "formLabel": "て形（并列/中顿）",
+          "kanji": "静かで",
+          "reading": "しずかで",
+          "ruleNote": "な形容词词干 + で"
+        },
+        {
+          "formCode": "conditional",
+          "formLabel": "假定形（如果…）",
+          "kanji": "静かなら",
+          "reading": "しずかなら",
+          "ruleNote": "な形容词词干 + なら"
+        }
+      ]
+    },
+    {
+      "id": "conj-benri",
+      "kanji": "便利",
+      "reading": "べんり",
+      "meaning": "方便的",
+      "group": "na_adj",
+      "groupLabel": "な形容词",
+      "level": "N4",
+      "pitchAccent": 1,
+      "forms": [
+        {
+          "formCode": "polite",
+          "formLabel": "敬体肯定",
+          "kanji": "便利です",
+          "reading": "べんりです",
+          "ruleNote": "な形容词词干 + です"
+        },
+        {
+          "formCode": "nai",
+          "formLabel": "ない形（否定）",
+          "kanji": "便利じゃない",
+          "reading": "べんりじゃない",
+          "ruleNote": "な形容词词干 + じゃない（或ではない）"
+        },
+        {
+          "formCode": "ta",
+          "formLabel": "た形（过去肯定）",
+          "kanji": "便利だった",
+          "reading": "べんりだった",
+          "ruleNote": "な形容词词干 + だった"
+        },
+        {
+          "formCode": "te",
+          "formLabel": "て形（并列/中顿）",
+          "kanji": "便利で",
+          "reading": "べんりで",
+          "ruleNote": "な形容词词干 + で"
+        },
+        {
+          "formCode": "conditional",
+          "formLabel": "假定形（如果…）",
+          "kanji": "便利なら",
+          "reading": "べんりなら",
+          "ruleNote": "な形容词词干 + なら"
+        }
+      ]
+    }
+  ],
+  "kanjiCatalog": [
+    {
+      "id": "kanji-nichi",
+      "character": "日",
+      "level": "N5",
+      "strokeCount": 4,
+      "radical": "日",
+      "components": [
+        "日 (太阳)"
+      ],
+      "onyomi": [
+        "ニチ",
+        "ジツ"
+      ],
+      "kunyomi": [
+        "ひ",
+        "-び",
+        "-か"
+      ],
+      "meaning": "太阳、日子、日本",
+      "mnemonic": "象形字：外框是太阳轮廓，中间一横代表太阳核心的光芒。",
+      "strokeGuide": "先写左竖，再横折钩，中间一短横，最后底横封口。",
+      "vocab": [
+        {
+          "surface": "日本",
+          "reading": "にほん",
+          "accent": 2,
+          "meaning": "日本"
+        },
+        {
+          "surface": "毎日",
+          "reading": "まいにち",
+          "accent": 1,
+          "meaning": "每天"
+        },
+        {
+          "surface": "休日",
+          "reading": "きゅうじつ",
+          "accent": 0,
+          "meaning": "休息日"
+        }
+      ]
+    },
+    {
+      "id": "kanji-getsu",
+      "character": "月",
+      "level": "N5",
+      "strokeCount": 4,
+      "radical": "月",
+      "components": [
+        "月 (新月)"
+      ],
+      "onyomi": [
+        "ゲツ",
+        "ガツ"
+      ],
+      "kunyomi": [
+        "つき"
+      ],
+      "meaning": "月亮、月份",
+      "mnemonic": "弯弯的新月挂在夜空，中间两横像月面上的云影。",
+      "strokeGuide": "先写左撇，再写横折钩，最后从上到下写内部两横。",
+      "vocab": [
+        {
+          "surface": "今月",
+          "reading": "こんげつ",
+          "accent": 0,
+          "meaning": "这个月"
+        },
+        {
+          "surface": "月曜日",
+          "reading": "げつようび",
+          "accent": 3,
+          "meaning": "星期一"
+        }
+      ]
+    },
+    {
+      "id": "kanji-gaku",
+      "character": "学",
+      "level": "N5",
+      "strokeCount": 8,
+      "radical": "子",
+      "components": [
+        "⺍ (双手/光点)",
+        "冖 (屋顶)",
+        "子 (孩童)"
+      ],
+      "onyomi": [
+        "ガク"
+      ],
+      "kunyomi": [
+        "まな-ぶ"
+      ],
+      "meaning": "学习、学问",
+      "mnemonic": "屋顶（冖）下孩子（子）点亮头顶的知识火花（⺍），专心学习。",
+      "strokeGuide": "上部三点从左至右（前两点朝右下，第三撇朝左下），再写秃宝盖与下方的「子」。",
+      "vocab": [
+        {
+          "surface": "学生",
+          "reading": "がくせい",
+          "accent": 0,
+          "meaning": "学生"
+        },
+        {
+          "surface": "大学",
+          "reading": "だいがく",
+          "accent": 0,
+          "meaning": "大学"
+        },
+        {
+          "surface": "学ぶ",
+          "reading": "まなぶ",
+          "accent": 0,
+          "meaning": "学习"
+        }
+      ]
+    },
+    {
+      "id": "kanji-sei",
+      "character": "生",
+      "level": "N5",
+      "strokeCount": 5,
+      "radical": "生",
+      "components": [
+        "丿",
+        "土 (土地)"
+      ],
+      "onyomi": [
+        "セイ",
+        "ショウ"
+      ],
+      "kunyomi": [
+        "い-きる",
+        "う-まれる",
+        "なま"
+      ],
+      "meaning": "生命、出生、学生",
+      "mnemonic": "嫩芽破土（土）而出，象征生机与成长。",
+      "strokeGuide": "先写短撇，再写上横、中竖、中短横，最后写最长底横稳住字形。",
+      "vocab": [
+        {
+          "surface": "先生",
+          "reading": "せんせい",
+          "accent": 3,
+          "meaning": "老师"
+        },
+        {
+          "surface": "生活",
+          "reading": "せいかつ",
+          "accent": 0,
+          "meaning": "生活"
+        },
+        {
+          "surface": "生きる",
+          "reading": "いきる",
+          "accent": 2,
+          "meaning": "生活 / 活着"
+        }
+      ]
+    },
+    {
+      "id": "kanji-shoku",
+      "character": "食",
+      "level": "N5",
+      "strokeCount": 9,
+      "radical": "食",
+      "components": [
+        "人 (人字顶)",
+        "良 (美好)"
+      ],
+      "onyomi": [
+        "ショク"
+      ],
+      "kunyomi": [
+        "た-べる",
+        "く-う"
+      ],
+      "meaning": "吃、食物、饮食",
+      "mnemonic": "把美好（良）的粮食端到人（人）面前，坐下来享用一餐。",
+      "strokeGuide": "顶部撇捺舒展盖住下方，下部最后一笔是右捺。",
+      "vocab": [
+        {
+          "surface": "食べる",
+          "reading": "たべる",
+          "accent": 2,
+          "meaning": "吃"
+        },
+        {
+          "surface": "食事",
+          "reading": "しょくじ",
+          "accent": 0,
+          "meaning": "用餐"
+        },
+        {
+          "surface": "朝食",
+          "reading": "ちょうしょく",
+          "accent": 0,
+          "meaning": "早餐"
+        }
+      ]
+    },
+    {
+      "id": "kanji-in",
+      "character": "飲",
+      "level": "N5",
+      "strokeCount": 12,
+      "radical": "食",
+      "components": [
+        "飠 (食字旁)",
+        "欠 (张口)"
+      ],
+      "onyomi": [
+        "イン"
+      ],
+      "kunyomi": [
+        "の-む"
+      ],
+      "meaning": "喝、饮品",
+      "mnemonic": "食字旁（飠）旁一个人张开口（欠），仰头喝水。",
+      "strokeGuide": "左窄右宽，左边食字旁紧凑，右边「欠」撇捺舒展。",
+      "vocab": [
+        {
+          "surface": "飲む",
+          "reading": "のむ",
+          "accent": 1,
+          "meaning": "喝"
+        },
+        {
+          "surface": "飲み物",
+          "reading": "のみもの",
+          "accent": 2,
+          "meaning": "饮料"
+        }
+      ]
+    },
+    {
+      "id": "kanji-ken",
+      "character": "見",
+      "level": "N5",
+      "strokeCount": 7,
+      "radical": "見",
+      "components": [
+        "目 (眼睛)",
+        "儿 (双腿)"
+      ],
+      "onyomi": [
+        "ケン"
+      ],
+      "kunyomi": [
+        "み-る",
+        "み-える",
+        "み-せる"
+      ],
+      "meaning": "看、看见、意见",
+      "mnemonic": "眼睛（目）长在双腿（儿）上主动走出去观察世界。",
+      "strokeGuide": "上部「目」宽度适中，下部撇与竖弯钩平稳托住。",
+      "vocab": [
+        {
+          "surface": "見る",
+          "reading": "みる",
+          "accent": 1,
+          "meaning": "看"
+        },
+        {
+          "surface": "意見",
+          "reading": "いけん",
+          "accent": 1,
+          "meaning": "意见"
+        },
+        {
+          "surface": "見学",
+          "reading": "けんがく",
+          "accent": 0,
+          "meaning": "参观学习"
+        }
+      ]
+    },
+    {
+      "id": "kanji-bun",
+      "character": "聞",
+      "level": "N5",
+      "strokeCount": 14,
+      "radical": "耳",
+      "components": [
+        "門 (大门)",
+        "耳 (耳朵)"
+      ],
+      "onyomi": [
+        "ブン",
+        "モン"
+      ],
+      "kunyomi": [
+        "き-く",
+        "き-こえる"
+      ],
+      "meaning": "听、询问、新闻",
+      "mnemonic": "把耳朵（耳）贴在门（門）边仔细倾听外面的消息。",
+      "strokeGuide": "先写外框「門」，再在门内居中写「耳」。",
+      "vocab": [
+        {
+          "surface": "聞く",
+          "reading": "きく",
+          "accent": 0,
+          "meaning": "听 / 问"
+        },
+        {
+          "surface": "新聞",
+          "reading": "しんぶん",
+          "accent": 0,
+          "meaning": "报纸"
+        }
+      ]
+    },
+    {
+      "id": "kanji-kou",
+      "character": "行",
+      "level": "N5",
+      "strokeCount": 6,
+      "radical": "行",
+      "components": [
+        "彳 (左步)",
+        "亍 (右步)"
+      ],
+      "onyomi": [
+        "コウ",
+        "ギョウ"
+      ],
+      "kunyomi": [
+        "い-く",
+        "ゆ-く",
+        "おこな-う"
+      ],
+      "meaning": "去、行动、银行",
+      "mnemonic": "十字路口左右迈步（彳+亍），踏上旅途前行。",
+      "strokeGuide": "左双人旁两撇平行，右边两横一竖钩稳健。",
+      "vocab": [
+        {
+          "surface": "行く",
+          "reading": "いく",
+          "accent": 0,
+          "meaning": "去"
+        },
+        {
+          "surface": "旅行",
+          "reading": "りょこう",
+          "accent": 0,
+          "meaning": "旅行"
+        },
+        {
+          "surface": "行う",
+          "reading": "おこなう",
+          "accent": 0,
+          "meaning": "举行 / 进行"
+        }
+      ]
+    },
+    {
+      "id": "kanji-ji",
+      "character": "時",
+      "level": "N5",
+      "strokeCount": 10,
+      "radical": "日",
+      "components": [
+        "日 (太阳)",
+        "寺 (寺院)"
+      ],
+      "onyomi": [
+        "ジ"
+      ],
+      "kunyomi": [
+        "とき"
+      ],
+      "meaning": "时间、小时、时候",
+      "mnemonic": "太阳（日）移动到寺院（寺）上方敲响钟声，报知时刻。",
+      "strokeGuide": "左「日」偏上，右「寺」横画长短错落，竖钩挺拔。",
+      "vocab": [
+        {
+          "surface": "時間",
+          "reading": "じかん",
+          "accent": 0,
+          "meaning": "时间"
+        },
+        {
+          "surface": "時々",
+          "reading": "ときどき",
+          "accent": 0,
+          "meaning": "有时"
+        }
+      ]
+    },
+    {
+      "id": "kanji-wa",
+      "character": "話",
+      "level": "N5",
+      "strokeCount": 13,
+      "radical": "言",
+      "components": [
+        "言 (语言)",
+        "舌 (舌头)"
+      ],
+      "onyomi": [
+        "ワ"
+      ],
+      "kunyomi": [
+        "はな-す",
+        "はなし"
+      ],
+      "meaning": "说话、故事、对话",
+      "mnemonic": "动用舌头（舌）发出语言（言），与人面对面交谈。",
+      "strokeGuide": "左「言」点与三横紧凑，右「舌」首笔是撇而非横。",
+      "vocab": [
+        {
+          "surface": "話す",
+          "reading": "はなす",
+          "accent": 2,
+          "meaning": "说话"
+        },
+        {
+          "surface": "電話",
+          "reading": "でんわ",
+          "accent": 0,
+          "meaning": "电话"
+        },
+        {
+          "surface": "会話",
+          "reading": "かいわ",
+          "accent": 0,
+          "meaning": "会话"
+        }
+      ]
+    },
+    {
+      "id": "kanji-sho",
+      "character": "書",
+      "level": "N5",
+      "strokeCount": 10,
+      "radical": "曰",
+      "components": [
+        "聿 (毛笔)",
+        "日 (纸面)"
+      ],
+      "onyomi": [
+        "ショ"
+      ],
+      "kunyomi": [
+        "か-く"
+      ],
+      "meaning": "写、书籍、文书",
+      "mnemonic": "手持毛笔（聿）在白纸（日）上郑重写下文字。",
+      "strokeGuide": "中竖贯穿上部五横，下部「日」居中承托。",
+      "vocab": [
+        {
+          "surface": "書く",
+          "reading": "かく",
+          "accent": 1,
+          "meaning": "写"
+        },
+        {
+          "surface": "辞書",
+          "reading": "じしょ",
+          "accent": 1,
+          "meaning": "词典"
+        },
+        {
+          "surface": "図書館",
+          "reading": "としょかん",
+          "accent": 2,
+          "meaning": "图书馆"
+        }
+      ]
+    },
+    {
+      "id": "kanji-shi",
+      "character": "仕",
+      "level": "N4",
+      "strokeCount": 5,
+      "radical": "人",
+      "components": [
+        "亻 (单人旁)",
+        "士 (武士/专业人士)"
+      ],
+      "onyomi": [
+        "シ",
+        "ジ"
+      ],
+      "kunyomi": [
+        "つか-える"
+      ],
+      "meaning": "工作、做事、侍奉",
+      "mnemonic": "人（亻）像专业人士（士）一样投入岗位做事。",
+      "strokeGuide": "单人旁撇竖利落，右部「士」上横长、下横短。",
+      "vocab": [
+        {
+          "surface": "仕事",
+          "reading": "しごと",
+          "accent": 0,
+          "meaning": "工作"
+        },
+        {
+          "surface": "仕方",
+          "reading": "しかた",
+          "accent": 0,
+          "meaning": "方法 / 办法"
+        }
+      ]
+    },
+    {
+      "id": "kanji-kou-think",
+      "character": "考",
+      "level": "N4",
+      "strokeCount": 6,
+      "radical": "老",
+      "components": [
+        "耂 (长者)",
+        "丂 (深思弯折)"
+      ],
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "かんが-える"
+      ],
+      "meaning": "思考、考虑",
+      "mnemonic": "如同阅历丰富的长者（耂）静下心来反复推敲（丂）。",
+      "strokeGuide": "先写土字头与长撇，下部短横后接竖折折钩。",
+      "vocab": [
+        {
+          "surface": "考える",
+          "reading": "かんがえる",
+          "accent": 4,
+          "meaning": "思考 / 考虑"
+        },
+        {
+          "surface": "参考",
+          "reading": "さんこう",
+          "accent": 0,
+          "meaning": "参考"
+        }
+      ]
+    },
+    {
+      "id": "kanji-kaku",
+      "character": "確",
+      "level": "N3",
+      "strokeCount": 15,
+      "radical": "石",
+      "components": [
+        "石 (岩石)",
+        "隺 (仙鹤高立)"
+      ],
+      "onyomi": [
+        "カク"
+      ],
+      "kunyomi": [
+        "たし-か",
+        "たし-かめる"
+      ],
+      "meaning": "确实、确认、准确",
+      "mnemonic": "像岩石（石）一样稳固踏实，目光如白鹤（隺）般精准锁定。",
+      "strokeGuide": "左「石」偏小偏上，右部宝盖与「隹」紧凑对齐。",
+      "vocab": [
+        {
+          "surface": "確認",
+          "reading": "かくにん",
+          "accent": 0,
+          "meaning": "确认"
+        },
+        {
+          "surface": "確か",
+          "reading": "たしか",
+          "accent": 1,
+          "meaning": "确实 / 好像"
+        },
+        {
+          "surface": "正確",
+          "reading": "せいかく",
+          "accent": 0,
+          "meaning": "准确"
+        }
+      ]
+    },
+    {
+      "id": "kanji-ron",
+      "character": "論",
+      "level": "N2",
+      "strokeCount": 15,
+      "radical": "言",
+      "components": [
+        "言 (言辞)",
+        "亼 (汇集)",
+        "冊 (书册条理)"
+      ],
+      "onyomi": [
+        "ロン"
+      ],
+      "kunyomi": [],
+      "meaning": "论述、逻辑、讨论",
+      "mnemonic": "把言辞（言）按书册条理（冊）汇集（亼）起来展开严密论证。",
+      "strokeGuide": "左「言」窄长，右部人字头盖住下方的「冊」形结构。",
+      "vocab": [
+        {
+          "surface": "論理",
+          "reading": "ろんり",
+          "accent": 1,
+          "meaning": "逻辑"
+        },
+        {
+          "surface": "議論",
+          "reading": "ぎろん",
+          "accent": 1,
+          "meaning": "讨论 / 议论"
+        },
+        {
+          "surface": "結論",
+          "reading": "けつろん",
+          "accent": 0,
+          "meaning": "结论"
+        }
+      ]
+    }
+  ],
+  "clozeGrammarCatalog": [
+    {
+      "id": "cloze-n5-wa-ga",
+      "level": "N5",
+      "grammarTitle": "は 与 が（主题 vs 新信息焦点）",
+      "before": "あそこにコンビニ",
+      "after": "ありますよ。",
+      "promptHint": "提示对方注意新发现的存在物（存在句主语）",
+      "acceptedAnswers": [
+        "が"
+      ],
+      "structure": "場所 に 名詞 が あります / います",
+      "subtleHint": "存在句引出未知事物用单音节格助词",
+      "contrastNote": "「は」用于已知主题对比；描述眼前存在的事物用「が」。",
+      "fullTranslation": "那边有一家便利店哦。"
+    },
+    {
+      "id": "cloze-n5-masenka",
+      "level": "N5",
+      "grammarTitle": "〜ませんか（礼貌邀约）",
+      "before": "仕事の後で、一緒にコーヒーを飲み",
+      "after": "。",
+      "promptHint": "礼貌邀请对方一起做某事（要不要一起…？）",
+      "acceptedAnswers": [
+        "ませんか"
+      ],
+      "structure": "動詞ます形词干 + ませんか",
+      "subtleHint": "ます形的否定疑问形式表委婉邀请",
+      "contrastNote": "比「〜ましょう」更尊重对方意愿，给对方留出拒绝空间。",
+      "fullTranslation": "下班后，要不要一起喝杯咖啡？"
+    },
+    {
+      "id": "cloze-n5-tekara",
+      "level": "N5",
+      "grammarTitle": "〜てから（动作先后顺序）",
+      "before": "手を洗っ",
+      "after": "、朝ごはんを食べます。",
+      "promptHint": "洗完手之后再吃早饭（先A再B）",
+      "acceptedAnswers": [
+        "てから"
+      ],
+      "structure": "動詞て形 + から",
+      "subtleHint": "て形后面加上表示起点的助词",
+      "contrastNote": "「〜てから」强调前项动作完成后才紧接着进行后项。",
+      "fullTranslation": "洗完手之后再吃早饭。"
+    },
+    {
+      "id": "cloze-n5-naide",
+      "level": "N5",
+      "grammarTitle": "〜ないでください（请不要…）",
+      "before": "美術館の中では、写真を撮ら",
+      "after": "。",
+      "promptHint": "礼貌提醒禁止某行为（请勿拍照）",
+      "acceptedAnswers": [
+        "ないでください"
+      ],
+      "structure": "動詞ない形 + でください",
+      "subtleHint": "ない形 + でください",
+      "contrastNote": "注意五段る尾动词「撮る」的ない形是「撮らない」。",
+      "fullTranslation": "在美术馆内请不要拍照。"
+    },
+    {
+      "id": "cloze-n4-takotogaaru",
+      "level": "N4",
+      "grammarTitle": "〜たことがある（过往经历）",
+      "before": "私は一度だけ北海道へ行っ",
+      "after": "。",
+      "promptHint": "表达曾经去过某地的经历（曾经…过）",
+      "acceptedAnswers": [
+        "たことがあります",
+        "たことがある"
+      ],
+      "structure": "動詞た形 + ことがある",
+      "subtleHint": "た形 + 形式名词こと + があります",
+      "contrastNote": "不能用「てことがある」，经历必须接过去形「た」。",
+      "fullTranslation": "我只去过一次北海道。"
+    },
+    {
+      "id": "cloze-n4-temoii",
+      "level": "N4",
+      "grammarTitle": "〜てもいいですか（请求许可）",
+      "before": "すみません、ここに座っ",
+      "after": "。",
+      "promptHint": "礼貌询问是否允许（可以坐这里吗？）",
+      "acceptedAnswers": [
+        "てもいいですか"
+      ],
+      "structure": "動詞て形 + もいいですか",
+      "subtleHint": "て形 + も + いいですか",
+      "contrastNote": "更正式场合可升级为「座ってもよろしいでしょうか」。",
+      "fullTranslation": "不好意思，我可以坐在这里吗？"
+    },
+    {
+      "id": "cloze-n4-nakereba",
+      "level": "N4",
+      "grammarTitle": "〜なければならない（必须/义务）",
+      "before": "明日までにレポートを出さ",
+      "after": "。",
+      "promptHint": "表达客观义务（必须在明天前提交）",
+      "acceptedAnswers": [
+        "なければなりません",
+        "なければならない",
+        "なきゃいけません"
+      ],
+      "structure": "動詞ない形词干 + なければならない",
+      "subtleHint": "去掉ない的「い」，接「ければなりません」",
+      "contrastNote": "口语中常缩略为「出さなきゃ」，书面与正式会话用完整形。",
+      "fullTranslation": "明天之前必须提交报告。"
+    },
+    {
+      "id": "cloze-n4-tsumorida",
+      "level": "N4",
+      "grammarTitle": "〜つもりだ（个人打算/计划）",
+      "before": "来年の春、日本へ留学する",
+      "after": "。",
+      "promptHint": "表达已经定下的个人打算（打算去留学）",
+      "acceptedAnswers": [
+        "つもりです",
+        "つもりだ"
+      ],
+      "structure": "動詞辞書形 / ない形 + つもりだ",
+      "subtleHint": "以「つ」开头的三假名形式名词 + です",
+      "contrastNote": "比「〜ようと思う」意志更明确、计划更成型。",
+      "fullTranslation": "明年春天我打算去日本留学。"
+    },
+    {
+      "id": "cloze-n3-okagede",
+      "level": "N3",
+      "grammarTitle": "〜おかげで（多亏了…好结果）",
+      "before": "毎日少しずつ練習した",
+      "after": "、聞き取れるようになりました。",
+      "promptHint": "引出积极原因并带有感激/庆幸语气（多亏了…）",
+      "acceptedAnswers": [
+        "おかげで"
+      ],
+      "structure": "普通形 / 名詞の + おかげで",
+      "subtleHint": "お + かげ + で",
+      "contrastNote": "若后项是消极负面结果，应改用「〜せいで」（都怪…）。",
+      "fullTranslation": "多亏了每天一点点练习，现在能听懂了。"
+    },
+    {
+      "id": "cloze-n3-younisuru",
+      "level": "N3",
+      "grammarTitle": "〜ようにする（努力养成习惯）",
+      "before": "健康のために、夜はなるべく早く寝る",
+      "after": "います。",
+      "promptHint": "持续有意识地努力做到某习惯（尽量做到早睡）",
+      "acceptedAnswers": [
+        "ようにして"
+      ],
+      "structure": "動詞辞書形 / ない形 + ようにしている",
+      "subtleHint": "ように + する的て形（后接います）",
+      "contrastNote": "「ことにする」侧重当场做出决定；「ようにする」侧重持续努力保持行为。",
+      "fullTranslation": "为了健康，我平时尽量早点睡。"
+    },
+    {
+      "id": "cloze-n2-nimokakawarazu",
+      "level": "N2",
+      "grammarTitle": "〜にもかかわらず（尽管…却仍然）",
+      "before": "激しい雨",
+      "after": "、会場には多くの人が集まった。",
+      "promptHint": "书面转折：不受前项不利条件影响（尽管下大雨…）",
+      "acceptedAnswers": [
+        "にもかかわらず",
+        "にも関わらず"
+      ],
+      "structure": "名詞 / 普通形 + にもかかわらず",
+      "subtleHint": "にも + かかわらず",
+      "contrastNote": "名词直接接「にもかかわらず」，无需加「だ」。",
+      "fullTranslation": "尽管下着大雨，会场还是聚集了很多人。"
+    },
+    {
+      "id": "cloze-n2-nichigainai",
+      "level": "N2",
+      "grammarTitle": "〜に違いない（肯定/想必一定是…）",
+      "before": "あんなに練習したのだから、彼は合格する",
+      "after": "。",
+      "promptHint": "基于充分依据做出强烈确信推断（肯定会合格）",
+      "acceptedAnswers": [
+        "に違いない",
+        "にちがいない",
+        "に違いありません"
+      ],
+      "structure": "普通形（ナ形/名詞去だ） + に違いない",
+      "subtleHint": "に + ちがい + ない",
+      "contrastNote": "主观确信度极高；客观推理常用「〜はずだ」。",
+      "fullTranslation": "他那么努力练习了，肯定能合格。"
+    },
+    {
+      "id": "cloze-n1-naradewano",
+      "level": "N1",
+      "grammarTitle": "〜ならではの（唯有…才独具的）",
+      "before": "京都",
+      "after": "落ち着いた街並みに心が癒やされた。",
+      "promptHint": "高度评价某事物独一无二的特色（唯有京都才有的…）",
+      "acceptedAnswers": [
+        "ならではの"
+      ],
+      "structure": "名詞 + ならではの + 名詞",
+      "subtleHint": "なら + では + の",
+      "contrastNote": "仅用于积极正面评价「独有魅力」，不可用于负面特征。",
+      "fullTranslation": "京都独有的沉静街景治愈了我的心。"
+    },
+    {
+      "id": "cloze-n1-yoginakusareru",
+      "level": "N1",
+      "grammarTitle": "〜を余儀なくされる（被迫/不得不…）",
+      "before": "台風の影響で、計画の変更",
+      "after": "。",
+      "promptHint": "书面正式表达：因不可抗外力被迫做出某事",
+      "acceptedAnswers": [
+        "を余儀なくされた",
+        "をよぎなくされた"
+      ],
+      "structure": "動作性名詞 + を余儀なくされる",
+      "subtleHint": "を + よぎなく + された",
+      "contrastNote": "多用于新闻、公文，主语因外部客观原因别无选择。",
+      "fullTranslation": "受台风影响，不得不变更计划。"
+    }
+  ],
+  "gradedReadings": [
+    {
+      "id": "reading-n5-cafe",
+      "level": "N5",
+      "title": "朝の静かな喫茶店",
+      "summary": "上班前在街角咖啡店用日语阅读十分钟的温暖日常。",
+      "estimatedMinutes": 3,
+      "sentences": [
+        {
+          "japanese": "駅の近くに小さな喫茶店があります。",
+          "translation": "车站附近有一家小小的咖啡店。",
+          "tokens": [
+            {
+              "surface": "駅",
+              "reading": "えき",
+              "accent": 1,
+              "meaning": "车站",
+              "level": "N5"
+            },
+            {
+              "surface": "の",
+              "reading": "",
+              "accent": null,
+              "meaning": "的（领格助词）",
+              "level": "N5"
+            },
+            {
+              "surface": "近く",
+              "reading": "ちかく",
+              "accent": 2,
+              "meaning": "附近",
+              "level": "N5"
+            },
+            {
+              "surface": "に",
+              "reading": "",
+              "accent": null,
+              "meaning": "在（存在地点助词）",
+              "level": "N5"
+            },
+            {
+              "surface": "小さな",
+              "reading": "ちいさな",
+              "accent": 1,
+              "meaning": "小小的（连体词）",
+              "level": "N5"
+            },
+            {
+              "surface": "喫茶店",
+              "reading": "きっさてん",
+              "accent": 0,
+              "meaning": "咖啡店 / 茶馆",
+              "level": "N5"
+            },
+            {
+              "surface": "が",
+              "reading": "",
+              "accent": null,
+              "meaning": "主格助词（表新信息）",
+              "level": "N5"
+            },
+            {
+              "surface": "あります",
+              "reading": "あります",
+              "accent": 3,
+              "meaning": "有 / 存在（无生命物）",
+              "level": "N5"
+            },
+            {
+              "surface": "。",
+              "reading": "",
+              "accent": null,
+              "meaning": "",
+              "level": "N5"
+            }
+          ]
+        },
+        {
+          "japanese": "私は毎朝そこで熱いコーヒーを飲みます。",
+          "translation": "我每天早上在那里喝一杯热咖啡。",
+          "tokens": [
+            {
+              "surface": "私",
+              "reading": "わたし",
+              "accent": 0,
+              "meaning": "我",
+              "level": "N5"
+            },
+            {
+              "surface": "は",
+              "reading": "",
+              "accent": null,
+              "meaning": "主题助词（读作 wa）",
+              "level": "N5"
+            },
+            {
+              "surface": "毎朝",
+              "reading": "まいあさ",
+              "accent": 1,
+              "meaning": "每天早上",
+              "level": "N5"
+            },
+            {
+              "surface": "そこ",
+              "reading": "そこ",
+              "accent": 0,
+              "meaning": "那里",
+              "level": "N5"
+            },
+            {
+              "surface": "で",
+              "reading": "",
+              "accent": null,
+              "meaning": "在（动作进行场所）",
+              "level": "N5"
+            },
+            {
+              "surface": "熱い",
+              "reading": "あつい",
+              "accent": 2,
+              "meaning": "热的 / 烫的",
+              "level": "N5"
+            },
+            {
+              "surface": "コーヒー",
+              "reading": "コーヒー",
+              "accent": 3,
+              "meaning": "咖啡",
+              "level": "N5"
+            },
+            {
+              "surface": "を",
+              "reading": "",
+              "accent": null,
+              "meaning": "宾格助词",
+              "level": "N5"
+            },
+            {
+              "surface": "飲みます",
+              "reading": "のみます",
+              "accent": 3,
+              "meaning": "喝（飲む的敬体）",
+              "level": "N5"
+            },
+            {
+              "surface": "。",
+              "reading": "",
+              "accent": null,
+              "meaning": "",
+              "level": "N5"
+            }
+          ]
+        },
+        {
+          "japanese": "仕事の前に十分だけ日本語の本を読みます。",
+          "translation": "上班前只读十分钟日语书。",
+          "tokens": [
+            {
+              "surface": "仕事",
+              "reading": "しごと",
+              "accent": 0,
+              "meaning": "工作",
+              "level": "N5"
+            },
+            {
+              "surface": "の",
+              "reading": "",
+              "accent": null,
+              "meaning": "的",
+              "level": "N5"
+            },
+            {
+              "surface": "前",
+              "reading": "まえ",
+              "accent": 1,
+              "meaning": "前面 / 之前",
+              "level": "N5"
+            },
+            {
+              "surface": "に",
+              "reading": "",
+              "accent": null,
+              "meaning": "时间点助词",
+              "level": "N5"
+            },
+            {
+              "surface": "十分",
+              "reading": "じゅっぷん",
+              "accent": 1,
+              "meaning": "十分钟（注意促音变）",
+              "level": "N5"
+            },
+            {
+              "surface": "だけ",
+              "reading": "だけ",
+              "accent": 0,
+              "meaning": "仅仅 / 只",
+              "level": "N5"
+            },
+            {
+              "surface": "日本語",
+              "reading": "にほんご",
+              "accent": 0,
+              "meaning": "日语",
+              "level": "N5"
+            },
+            {
+              "surface": "の",
+              "reading": "",
+              "accent": null,
+              "meaning": "的",
+              "level": "N5"
+            },
+            {
+              "surface": "本",
+              "reading": "ほん",
+              "accent": 1,
+              "meaning": "书",
+              "level": "N5"
+            },
+            {
+              "surface": "を",
+              "reading": "",
+              "accent": null,
+              "meaning": "宾格助词",
+              "level": "N5"
+            },
+            {
+              "surface": "読みます",
+              "reading": "よみます",
+              "accent": 3,
+              "meaning": "阅读（読む的敬体）",
+              "level": "N5"
+            },
+            {
+              "surface": "。",
+              "reading": "",
+              "accent": null,
+              "meaning": "",
+              "level": "N5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading-n4-habit",
+      "level": "N4",
+      "title": "毎日少しずつ続ける力",
+      "summary": "为什么短而稳定的每日复习胜过周末突击？体验N4复合句与习惯表达。",
+      "estimatedMinutes": 4,
+      "sentences": [
+        {
+          "japanese": "新しい言葉を覚えるとき、一度にたくさん勉強しても忘れやすいです。",
+          "translation": "记新单词时，就算一次性学很多也很容易忘记。",
+          "tokens": [
+            {
+              "surface": "新しい",
+              "reading": "あたらしい",
+              "accent": 4,
+              "meaning": "新的",
+              "level": "N5"
+            },
+            {
+              "surface": "言葉",
+              "reading": "ことば",
+              "accent": 3,
+              "meaning": "词语 / 语言",
+              "level": "N5"
+            },
+            {
+              "surface": "を",
+              "reading": "",
+              "accent": null,
+              "meaning": "宾格助词",
+              "level": "N5"
+            },
+            {
+              "surface": "覚える",
+              "reading": "おぼえる",
+              "accent": 3,
+              "meaning": "记住 / 掌握",
+              "level": "N4"
+            },
+            {
+              "surface": "とき",
+              "reading": "とき",
+              "accent": 2,
+              "meaning": "…的时候",
+              "level": "N4"
+            },
+            {
+              "surface": "、",
+              "reading": "",
+              "accent": null,
+              "meaning": "",
+              "level": "N5"
+            },
+            {
+              "surface": "一度に",
+              "reading": "いちどに",
+              "accent": 0,
+              "meaning": "一次性地 / 同时",
+              "level": "N4"
+            },
+            {
+              "surface": "たくさん",
+              "reading": "たくさん",
+              "accent": 3,
+              "meaning": "很多",
+              "level": "N5"
+            },
+            {
+              "surface": "勉強しても",
+              "reading": "べんきょうしても",
+              "accent": 0,
+              "meaning": "即使学习也…（ても表让步）",
+              "level": "N4"
+            },
+            {
+              "surface": "忘れやすい",
+              "reading": "わすれやすい",
+              "accent": 0,
+              "meaning": "容易忘记（ます词干+やすい）",
+              "level": "N4"
+            },
+            {
+              "surface": "です",
+              "reading": "",
+              "accent": null,
+              "meaning": "敬体助动词",
+              "level": "N5"
+            },
+            {
+              "surface": "。",
+              "reading": "",
+              "accent": null,
+              "meaning": "",
+              "level": "N5"
+            }
+          ]
+        },
+        {
+          "japanese": "ですから、毎日十五分でも復習するようにしています。",
+          "translation": "因此，我尽量每天哪怕只有十五分钟也坚持复习。",
+          "tokens": [
+            {
+              "surface": "ですから",
+              "reading": "ですから",
+              "accent": 1,
+              "meaning": "因此 / 所以",
+              "level": "N4"
+            },
+            {
+              "surface": "、",
+              "reading": "",
+              "accent": null,
+              "meaning": "",
+              "level": "N5"
+            },
+            {
+              "surface": "毎日",
+              "reading": "まいにち",
+              "accent": 1,
+              "meaning": "每天",
+              "level": "N5"
+            },
+            {
+              "surface": "十五分",
+              "reading": "じゅうごふん",
+              "accent": 3,
+              "meaning": "十五分钟",
+              "level": "N5"
+            },
+            {
+              "surface": "でも",
+              "reading": "",
+              "accent": null,
+              "meaning": "哪怕 / 即使",
+              "level": "N4"
+            },
+            {
+              "surface": "復習する",
+              "reading": "ふくしゅうする",
+              "accent": 0,
+              "meaning": "复习",
+              "level": "N4"
+            },
+            {
+              "surface": "ようにしています",
+              "reading": "ようにしています",
+              "accent": 0,
+              "meaning": "努力保持…习惯",
+              "level": "N3"
+            },
+            {
+              "surface": "。",
+              "reading": "",
+              "accent": null,
+              "meaning": "",
+              "level": "N5"
+            }
+          ]
+        },
+        {
+          "japanese": "間違えた問題をもう一度確かめると、自信がついてきます。",
+          "translation": "把做错的题目再确认一遍，自信就会慢慢建立起来。",
+          "tokens": [
+            {
+              "surface": "間違えた",
+              "reading": "まちがえた",
+              "accent": 4,
+              "meaning": "弄错的 / 答错的",
+              "level": "N4"
+            },
+            {
+              "surface": "問題",
+              "reading": "もんだい",
+              "accent": 0,
+              "meaning": "问题 / 题目",
+              "level": "N5"
+            },
+            {
+              "surface": "を",
+              "reading": "",
+              "accent": null,
+              "meaning": "宾格助词",
+              "level": "N5"
+            },
+            {
+              "surface": "もう一度",
+              "reading": "もういちど",
+              "accent": 0,
+              "meaning": "再一次",
+              "level": "N5"
+            },
+            {
+              "surface": "確かめると",
+              "reading": "たしかめると",
+              "accent": 0,
+              "meaning": "一确认的话（と表恒常条件）",
+              "level": "N4"
+            },
+            {
+              "surface": "、",
+              "reading": "",
+              "accent": null,
+              "meaning": "",
+              "level": "N5"
+            },
+            {
+              "surface": "自信",
+              "reading": "じしん",
+              "accent": 0,
+              "meaning": "自信",
+              "level": "N3"
+            },
+            {
+              "surface": "が",
+              "reading": "",
+              "accent": null,
+              "meaning": "主格助词",
+              "level": "N5"
+            },
+            {
+              "surface": "ついてきます",
+              "reading": "ついてきます",
+              "accent": 5,
+              "meaning": "逐渐具备 / 建立起来",
+              "level": "N4"
+            },
+            {
+              "surface": "。",
+              "reading": "",
+              "accent": null,
+              "meaning": "",
+              "level": "N5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading-n3-work",
+      "level": "N3",
+      "title": "伝わる連絡の書き方",
+      "summary": "在职场邮件与汇报中如何先把结论说清楚，减少沟通误解。",
+      "estimatedMinutes": 5,
+      "sentences": [
+        {
+          "japanese": "仕事で連絡するときは、最初に結論を伝えることが大切です。",
+          "translation": "在工作中进行联络时，首先传达结论是非常重要的。",
+          "tokens": [
+            {
+              "surface": "仕事",
+              "reading": "しごと",
+              "accent": 0,
+              "meaning": "工作",
+              "level": "N5"
+            },
+            {
+              "surface": "で",
+              "reading": "",
+              "accent": null,
+              "meaning": "在…方面/范围",
+              "level": "N5"
+            },
+            {
+              "surface": "連絡する",
+              "reading": "れんらくする",
+              "accent": 0,
+              "meaning": "联系 / 联络",
+              "level": "N4"
+            },
+            {
+              "surface": "ときは",
+              "reading": "ときは",
+              "accent": 2,
+              "meaning": "…的时候",
+              "level": "N4"
+            },
+            {
+              "surface": "、",
+              "reading": "",
+              "accent": null,
+              "meaning": "",
+              "level": "N5"
+            },
+            {
+              "surface": "最初に",
+              "reading": "さいしょに",
+              "accent": 0,
+              "meaning": "首先 / 最开始",
+              "level": "N4"
+            },
+            {
+              "surface": "結論",
+              "reading": "けつろん",
+              "accent": 0,
+              "meaning": "结论",
+              "level": "N3"
+            },
+            {
+              "surface": "を",
+              "reading": "",
+              "accent": null,
+              "meaning": "宾格助词",
+              "level": "N5"
+            },
+            {
+              "surface": "伝える",
+              "reading": "つたえる",
+              "accent": 0,
+              "meaning": "传达 / 转告",
+              "level": "N4"
+            },
+            {
+              "surface": "ことが",
+              "reading": "",
+              "accent": null,
+              "meaning": "形式名词名物化",
+              "level": "N4"
+            },
+            {
+              "surface": "大切",
+              "reading": "たいせつ",
+              "accent": 0,
+              "meaning": "重要 / 珍视",
+              "level": "N5"
+            },
+            {
+              "surface": "です",
+              "reading": "",
+              "accent": null,
+              "meaning": "是",
+              "level": "N5"
+            },
+            {
+              "surface": "。",
+              "reading": "",
+              "accent": null,
+              "meaning": "",
+              "level": "N5"
+            }
+          ]
+        },
+        {
+          "japanese": "理由だけを長く説明すると、相手は何をすればいいか迷ってしまいます。",
+          "translation": "如果只顾着长篇解释理由，对方就会困惑自己该怎么做。",
+          "tokens": [
+            {
+              "surface": "理由",
+              "reading": "りゆう",
+              "accent": 0,
+              "meaning": "理由 / 原因",
+              "level": "N4"
+            },
+            {
+              "surface": "だけ",
+              "reading": "だけ",
+              "accent": 0,
+              "meaning": "只 / 光是",
+              "level": "N5"
+            },
+            {
+              "surface": "を",
+              "reading": "",
+              "accent": null,
+              "meaning": "宾格助词",
+              "level": "N5"
+            },
+            {
+              "surface": "長く",
+              "reading": "ながく",
+              "accent": 1,
+              "meaning": "长长地（い形连用副词化）",
+              "level": "N5"
+            },
+            {
+              "surface": "説明すると",
+              "reading": "せつめいすると",
+              "accent": 0,
+              "meaning": "如果解释的话",
+              "level": "N4"
+            },
+            {
+              "surface": "、",
+              "reading": "",
+              "accent": null,
+              "meaning": "",
+              "level": "N5"
+            },
+            {
+              "surface": "相手",
+              "reading": "あいて",
+              "accent": 3,
+              "meaning": "对方",
+              "level": "N3"
+            },
+            {
+              "surface": "は",
+              "reading": "",
+              "accent": null,
+              "meaning": "主题助词",
+              "level": "N5"
+            },
+            {
+              "surface": "何をすればいいか",
+              "reading": "なにをすればいいか",
+              "accent": 1,
+              "meaning": "该做什么才好",
+              "level": "N3"
+            },
+            {
+              "surface": "迷ってしまいます",
+              "reading": "まよってしまいます",
+              "accent": 0,
+              "meaning": "陷入困惑（てしまう表遗憾结果）",
+              "level": "N3"
+            },
+            {
+              "surface": "。",
+              "reading": "",
+              "accent": null,
+              "meaning": "",
+              "level": "N5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading-n2-nuance",
+      "level": "N2",
+      "title": "文脈から読み解く日本語の曖昧さ",
+      "summary": "理解日语委婉表达背后的真实立场，培养N2–N1阅读语感。",
+      "estimatedMinutes": 6,
+      "sentences": [
+        {
+          "japanese": "日本語の会話では、相手の配慮から直接的な否定を避ける傾向がある。",
+          "translation": "在日语对话中，出于对对方的体谅，往往倾向于避免直接否定。",
+          "tokens": [
+            {
+              "surface": "日本語",
+              "reading": "にほんご",
+              "accent": 0,
+              "meaning": "日语",
+              "level": "N5"
+            },
+            {
+              "surface": "の",
+              "reading": "",
+              "accent": null,
+              "meaning": "的",
+              "level": "N5"
+            },
+            {
+              "surface": "会話",
+              "reading": "かいわ",
+              "accent": 0,
+              "meaning": "对话 / 会话",
+              "level": "N4"
+            },
+            {
+              "surface": "では",
+              "reading": "",
+              "accent": null,
+              "meaning": "在…之中",
+              "level": "N4"
+            },
+            {
+              "surface": "、",
+              "reading": "",
+              "accent": null,
+              "meaning": "",
+              "level": "N5"
+            },
+            {
+              "surface": "相手",
+              "reading": "あいて",
+              "accent": 3,
+              "meaning": "对方",
+              "level": "N3"
+            },
+            {
+              "surface": "への",
+              "reading": "",
+              "accent": null,
+              "meaning": "对于…的",
+              "level": "N3"
+            },
+            {
+              "surface": "配慮",
+              "reading": "はいりょ",
+              "accent": 1,
+              "meaning": "关怀 / 体谅 / 顾虑",
+              "level": "N2"
+            },
+            {
+              "surface": "から",
+              "reading": "",
+              "accent": null,
+              "meaning": "出于（原因）",
+              "level": "N4"
+            },
+            {
+              "surface": "直接的",
+              "reading": "ちょくせつてき",
+              "accent": 0,
+              "meaning": "直接的",
+              "level": "N2"
+            },
+            {
+              "surface": "な",
+              "reading": "",
+              "accent": null,
+              "meaning": "连体修饰",
+              "level": "N5"
+            },
+            {
+              "surface": "否定",
+              "reading": "ひてい",
+              "accent": 0,
+              "meaning": "否定",
+              "level": "N2"
+            },
+            {
+              "surface": "を",
+              "reading": "",
+              "accent": null,
+              "meaning": "宾格",
+              "level": "N5"
+            },
+            {
+              "surface": "避ける",
+              "reading": "さける",
+              "accent": 2,
+              "meaning": "避开 / 避免",
+              "level": "N2"
+            },
+            {
+              "surface": "傾向",
+              "reading": "けいこう",
+              "accent": 0,
+              "meaning": "倾向 / 趋势",
+              "level": "N2"
+            },
+            {
+              "surface": "がある",
+              "reading": "がある",
+              "accent": 2,
+              "meaning": "有…的情况",
+              "level": "N4"
+            },
+            {
+              "surface": "。",
+              "reading": "",
+              "accent": null,
+              "meaning": "",
+              "level": "N5"
+            }
+          ]
+        },
+        {
+          "japanese": "「検討いたします」という表現も、文脈によっては丁寧な断りを意味しかねない。",
+          "translation": "就连「我们会再研究看看」这一表达，视语境不同也可能意味着委婉拒绝。",
+          "tokens": [
+            {
+              "surface": "「",
+              "reading": "",
+              "accent": null,
+              "meaning": "",
+              "level": "N5"
+            },
+            {
+              "surface": "検討",
+              "reading": "けんとう",
+              "accent": 0,
+              "meaning": "探讨 / 研究考虑",
+              "level": "N2"
+            },
+            {
+              "surface": "いたします",
+              "reading": "いたします",
+              "accent": 4,
+              "meaning": "做（する的自谦语）",
+              "level": "N3"
+            },
+            {
+              "surface": "」",
+              "reading": "",
+              "accent": null,
+              "meaning": "",
+              "level": "N5"
+            },
+            {
+              "surface": "という",
+              "reading": "",
+              "accent": null,
+              "meaning": "所谓 / 这一",
+              "level": "N4"
+            },
+            {
+              "surface": "表現",
+              "reading": "ひょうげん",
+              "accent": 3,
+              "meaning": "表达 / 表现",
+              "level": "N3"
+            },
+            {
+              "surface": "も",
+              "reading": "",
+              "accent": null,
+              "meaning": "也",
+              "level": "N5"
+            },
+            {
+              "surface": "、",
+              "reading": "",
+              "accent": null,
+              "meaning": "",
+              "level": "N5"
+            },
+            {
+              "surface": "文脈",
+              "reading": "ぶんみゃく",
+              "accent": 0,
+              "meaning": "上下文 / 语境",
+              "level": "N2"
+            },
+            {
+              "surface": "によっては",
+              "reading": "",
+              "accent": null,
+              "meaning": "根据…不同有时会…",
+              "level": "N2"
+            },
+            {
+              "surface": "丁寧",
+              "reading": "ていねい",
+              "accent": 1,
+              "meaning": "礼貌 / 周到",
+              "level": "N4"
+            },
+            {
+              "surface": "な",
+              "reading": "",
+              "accent": null,
+              "meaning": "连体",
+              "level": "N5"
+            },
+            {
+              "surface": "断り",
+              "reading": "ことわり",
+              "accent": 4,
+              "meaning": "拒绝 / 推辞",
+              "level": "N2"
+            },
+            {
+              "surface": "を",
+              "reading": "",
+              "accent": null,
+              "meaning": "宾格",
+              "level": "N5"
+            },
+            {
+              "surface": "意味しかねない",
+              "reading": "いみしかねない",
+              "accent": 1,
+              "meaning": "有可能意味着…（かねない表顾虑可能）",
+              "level": "N2"
+            },
+            {
+              "surface": "。",
+              "reading": "",
+              "accent": null,
+              "meaning": "",
+              "level": "N5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pitchDictionary": [
+    {
+      "surface": "雨",
+      "reading": "あめ",
+      "accent": 1,
+      "meaning": "雨",
+      "level": "N5",
+      "note": "头高型 [1]：あ↓め（对比：飴 [0] あ↑めー）"
+    },
+    {
+      "surface": "飴",
+      "reading": "あめ",
+      "accent": 0,
+      "meaning": "糖果",
+      "level": "N5",
+      "note": "平板型 [0]：あ↑めー（对比：雨 [1] あ↓め）"
+    },
+    {
+      "surface": "箸",
+      "reading": "はし",
+      "accent": 1,
+      "meaning": "筷子",
+      "level": "N5",
+      "note": "头高型 [1]：は↓し（对比：橋 [2] は↑し↓）"
+    },
+    {
+      "surface": "橋",
+      "reading": "はし",
+      "accent": 2,
+      "meaning": "桥梁",
+      "level": "N5",
+      "note": "尾高型 [2]：は↑し↓（接助词が时が降调）"
+    },
+    {
+      "surface": "端",
+      "reading": "はし",
+      "accent": 0,
+      "meaning": "边缘 / 尽头",
+      "level": "N4",
+      "note": "平板型 [0]：は↑しー（接助词が仍保持高音）"
+    },
+    {
+      "surface": "今",
+      "reading": "いま",
+      "accent": 1,
+      "meaning": "现在",
+      "level": "N5",
+      "note": "头高型 [1]"
+    },
+    {
+      "surface": "朝",
+      "reading": "あさ",
+      "accent": 1,
+      "meaning": "早晨",
+      "level": "N5",
+      "note": "头高型 [1]"
+    },
+    {
+      "surface": "夜",
+      "reading": "よる",
+      "accent": 1,
+      "meaning": "夜晚",
+      "level": "N5",
+      "note": "头高型 [1]"
+    },
+    {
+      "surface": "友達",
+      "reading": "ともだち",
+      "accent": 0,
+      "meaning": "朋友",
+      "level": "N5",
+      "note": "平板型 [0]"
+    },
+    {
+      "surface": "家族",
+      "reading": "かぞく",
+      "accent": 1,
+      "meaning": "家人",
+      "level": "N5",
+      "note": "头高型 [1]"
+    },
+    {
+      "surface": "水",
+      "reading": "みず",
+      "accent": 0,
+      "meaning": "水",
+      "level": "N5",
+      "note": "平板型 [0]"
+    },
+    {
+      "surface": "お茶",
+      "reading": "おちゃ",
+      "accent": 0,
+      "meaning": "茶",
+      "level": "N5",
+      "note": "平板型 [0]"
+    },
+    {
+      "surface": "日本",
+      "reading": "にほん",
+      "accent": 2,
+      "meaning": "日本",
+      "level": "N5"
+    },
+    {
+      "surface": "毎日",
+      "reading": "まいにち",
+      "accent": 1,
+      "meaning": "每天",
+      "level": "N5"
+    },
+    {
+      "surface": "休日",
+      "reading": "きゅうじつ",
+      "accent": 0,
+      "meaning": "休息日",
+      "level": "N5"
+    },
+    {
+      "surface": "今月",
+      "reading": "こんげつ",
+      "accent": 0,
+      "meaning": "这个月",
+      "level": "N5"
+    },
+    {
+      "surface": "月曜日",
+      "reading": "げつようび",
+      "accent": 3,
+      "meaning": "星期一",
+      "level": "N5"
+    },
+    {
+      "surface": "学生",
+      "reading": "がくせい",
+      "accent": 0,
+      "meaning": "学生",
+      "level": "N5"
+    },
+    {
+      "surface": "大学",
+      "reading": "だいがく",
+      "accent": 0,
+      "meaning": "大学",
+      "level": "N5"
+    },
+    {
+      "surface": "学ぶ",
+      "reading": "まなぶ",
+      "accent": 0,
+      "meaning": "学习",
+      "level": "N5"
+    },
+    {
+      "surface": "先生",
+      "reading": "せんせい",
+      "accent": 3,
+      "meaning": "老师",
+      "level": "N5"
+    },
+    {
+      "surface": "生活",
+      "reading": "せいかつ",
+      "accent": 0,
+      "meaning": "生活",
+      "level": "N5"
+    },
+    {
+      "surface": "生きる",
+      "reading": "いきる",
+      "accent": 2,
+      "meaning": "生活 / 活着",
+      "level": "N5"
+    },
+    {
+      "surface": "食べる",
+      "reading": "たべる",
+      "accent": 2,
+      "meaning": "吃",
+      "level": "N5"
+    },
+    {
+      "surface": "食事",
+      "reading": "しょくじ",
+      "accent": 0,
+      "meaning": "用餐",
+      "level": "N5"
+    },
+    {
+      "surface": "朝食",
+      "reading": "ちょうしょく",
+      "accent": 0,
+      "meaning": "早餐",
+      "level": "N5"
+    },
+    {
+      "surface": "飲む",
+      "reading": "のむ",
+      "accent": 1,
+      "meaning": "喝",
+      "level": "N5"
+    },
+    {
+      "surface": "飲み物",
+      "reading": "のみもの",
+      "accent": 2,
+      "meaning": "饮料",
+      "level": "N5"
+    },
+    {
+      "surface": "見る",
+      "reading": "みる",
+      "accent": 1,
+      "meaning": "看",
+      "level": "N5"
+    },
+    {
+      "surface": "意見",
+      "reading": "いけん",
+      "accent": 1,
+      "meaning": "意见",
+      "level": "N5"
+    },
+    {
+      "surface": "見学",
+      "reading": "けんがく",
+      "accent": 0,
+      "meaning": "参观学习",
+      "level": "N5"
+    },
+    {
+      "surface": "聞く",
+      "reading": "きく",
+      "accent": 0,
+      "meaning": "听 / 问",
+      "level": "N5"
+    },
+    {
+      "surface": "新聞",
+      "reading": "しんぶん",
+      "accent": 0,
+      "meaning": "报纸",
+      "level": "N5"
+    },
+    {
+      "surface": "行く",
+      "reading": "いく",
+      "accent": 0,
+      "meaning": "去",
+      "level": "N5"
+    },
+    {
+      "surface": "旅行",
+      "reading": "りょこう",
+      "accent": 0,
+      "meaning": "旅行",
+      "level": "N5"
+    },
+    {
+      "surface": "行う",
+      "reading": "おこなう",
+      "accent": 0,
+      "meaning": "举行 / 进行",
+      "level": "N5"
+    },
+    {
+      "surface": "時間",
+      "reading": "じかん",
+      "accent": 0,
+      "meaning": "时间",
+      "level": "N5"
+    },
+    {
+      "surface": "時々",
+      "reading": "ときどき",
+      "accent": 0,
+      "meaning": "有时",
+      "level": "N5"
+    },
+    {
+      "surface": "話す",
+      "reading": "はなす",
+      "accent": 2,
+      "meaning": "说话",
+      "level": "N5"
+    },
+    {
+      "surface": "電話",
+      "reading": "でんわ",
+      "accent": 0,
+      "meaning": "电话",
+      "level": "N5"
+    },
+    {
+      "surface": "会話",
+      "reading": "かいわ",
+      "accent": 0,
+      "meaning": "会话",
+      "level": "N5"
+    },
+    {
+      "surface": "書く",
+      "reading": "かく",
+      "accent": 1,
+      "meaning": "写",
+      "level": "N5"
+    },
+    {
+      "surface": "辞書",
+      "reading": "じしょ",
+      "accent": 1,
+      "meaning": "词典",
+      "level": "N5"
+    },
+    {
+      "surface": "図書館",
+      "reading": "としょかん",
+      "accent": 2,
+      "meaning": "图书馆",
+      "level": "N5"
+    },
+    {
+      "surface": "仕事",
+      "reading": "しごと",
+      "accent": 0,
+      "meaning": "工作",
+      "level": "N4"
+    },
+    {
+      "surface": "仕方",
+      "reading": "しかた",
+      "accent": 0,
+      "meaning": "方法 / 办法",
+      "level": "N4"
+    },
+    {
+      "surface": "考える",
+      "reading": "かんがえる",
+      "accent": 4,
+      "meaning": "思考 / 考虑",
+      "level": "N4"
+    },
+    {
+      "surface": "参考",
+      "reading": "さんこう",
+      "accent": 0,
+      "meaning": "参考",
+      "level": "N4"
+    },
+    {
+      "surface": "確認",
+      "reading": "かくにん",
+      "accent": 0,
+      "meaning": "确认",
+      "level": "N3"
+    },
+    {
+      "surface": "確か",
+      "reading": "たしか",
+      "accent": 1,
+      "meaning": "确实 / 好像",
+      "level": "N3"
+    },
+    {
+      "surface": "正確",
+      "reading": "せいかく",
+      "accent": 0,
+      "meaning": "准确",
+      "level": "N3"
+    },
+    {
+      "surface": "論理",
+      "reading": "ろんり",
+      "accent": 1,
+      "meaning": "逻辑",
+      "level": "N2"
+    },
+    {
+      "surface": "議論",
+      "reading": "ぎろん",
+      "accent": 1,
+      "meaning": "讨论 / 议论",
+      "level": "N2"
+    },
+    {
+      "surface": "結論",
+      "reading": "けつろん",
+      "accent": 0,
+      "meaning": "结论",
+      "level": "N2"
+    },
+    {
+      "surface": "買う",
+      "reading": "かう",
+      "accent": 0,
+      "meaning": "买",
+      "level": "N5",
+      "note": "五段动词（う尾）"
+    },
+    {
+      "surface": "会う",
+      "reading": "あう",
+      "accent": 1,
+      "meaning": "见面",
+      "level": "N5",
+      "note": "五段动词（う尾）"
+    },
+    {
+      "surface": "泳ぐ",
+      "reading": "およぐ",
+      "accent": 2,
+      "meaning": "游泳",
+      "level": "N5",
+      "note": "五段动词（ぐ尾）"
+    },
+    {
+      "surface": "急ぐ",
+      "reading": "いそぐ",
+      "accent": 2,
+      "meaning": "赶紧 / 匆忙",
+      "level": "N4",
+      "note": "五段动词（ぐ尾）"
+    },
+    {
+      "surface": "待つ",
+      "reading": "まつ",
+      "accent": 1,
+      "meaning": "等待",
+      "level": "N5",
+      "note": "五段动词（つ尾）"
+    },
+    {
+      "surface": "持つ",
+      "reading": "もつ",
+      "accent": 1,
+      "meaning": "拿 / 持有",
+      "level": "N5",
+      "note": "五段动词（つ尾）"
+    },
+    {
+      "surface": "遊ぶ",
+      "reading": "あそぶ",
+      "accent": 0,
+      "meaning": "玩耍",
+      "level": "N5",
+      "note": "五段动词（ぶ尾）"
+    },
+    {
+      "surface": "読む",
+      "reading": "よむ",
+      "accent": 1,
+      "meaning": "阅读",
+      "level": "N5",
+      "note": "五段动词（む尾）"
+    },
+    {
+      "surface": "帰る",
+      "reading": "かえる",
+      "accent": 1,
+      "meaning": "回家 / 归来",
+      "level": "N5",
+      "note": "五段动词（る尾）"
+    },
+    {
+      "surface": "走る",
+      "reading": "はしる",
+      "accent": 2,
+      "meaning": "奔跑",
+      "level": "N5",
+      "note": "五段动词（る尾）"
+    },
+    {
+      "surface": "作る",
+      "reading": "つくる",
+      "accent": 2,
+      "meaning": "制作",
+      "level": "N5",
+      "note": "五段动词（る尾）"
+    },
+    {
+      "surface": "起きる",
+      "reading": "おきる",
+      "accent": 2,
+      "meaning": "起床",
+      "level": "N5",
+      "note": "一段动词"
+    },
+    {
+      "surface": "寝る",
+      "reading": "ねる",
+      "accent": 0,
+      "meaning": "睡觉",
+      "level": "N5",
+      "note": "一段动词"
+    },
+    {
+      "surface": "教える",
+      "reading": "おしえる",
+      "accent": 0,
+      "meaning": "教 / 告诉",
+      "level": "N5",
+      "note": "一段动词"
+    },
+    {
+      "surface": "忘れる",
+      "reading": "わすれる",
+      "accent": 0,
+      "meaning": "忘记",
+      "level": "N4",
+      "note": "一段动词"
+    },
+    {
+      "surface": "する",
+      "reading": "する",
+      "accent": 0,
+      "meaning": "做",
+      "level": "N5",
+      "note": "サ变动词（不规则）"
+    },
+    {
+      "surface": "勉強する",
+      "reading": "べんきょうする",
+      "accent": 0,
+      "meaning": "学习",
+      "level": "N5",
+      "note": "サ变动词（不规则）"
+    },
+    {
+      "surface": "来る",
+      "reading": "くる",
+      "accent": 1,
+      "meaning": "来",
+      "level": "N5",
+      "note": "カ变动词（不规则）"
+    },
+    {
+      "surface": "高い",
+      "reading": "たかい",
+      "accent": 2,
+      "meaning": "高的 / 贵的",
+      "level": "N5",
+      "note": "い形容词"
+    },
+    {
+      "surface": "忙しい",
+      "reading": "いそがしい",
+      "accent": 4,
+      "meaning": "忙碌的",
+      "level": "N5",
+      "note": "い形容词"
+    },
+    {
+      "surface": "いい",
+      "reading": "いい",
+      "accent": 1,
+      "meaning": "好的",
+      "level": "N5",
+      "note": "い形容词（特例）"
+    },
+    {
+      "surface": "静か",
+      "reading": "しずか",
+      "accent": 1,
+      "meaning": "安静的",
+      "level": "N5",
+      "note": "な形容词"
+    },
+    {
+      "surface": "便利",
+      "reading": "べんり",
+      "accent": 1,
+      "meaning": "方便的",
+      "level": "N4",
+      "note": "な形容词"
+    },
+    {
+      "surface": "駅",
+      "reading": "えき",
+      "accent": 1,
+      "meaning": "车站",
+      "level": "N5"
+    },
+    {
+      "surface": "近く",
+      "reading": "ちかく",
+      "accent": 2,
+      "meaning": "附近",
+      "level": "N5"
+    },
+    {
+      "surface": "小さな",
+      "reading": "ちいさな",
+      "accent": 1,
+      "meaning": "小小的（连体词）",
+      "level": "N5"
+    },
+    {
+      "surface": "喫茶店",
+      "reading": "きっさてん",
+      "accent": 0,
+      "meaning": "咖啡店 / 茶馆",
+      "level": "N5"
+    },
+    {
+      "surface": "あります",
+      "reading": "あります",
+      "accent": 3,
+      "meaning": "有 / 存在（无生命物）",
+      "level": "N5"
+    },
+    {
+      "surface": "私",
+      "reading": "わたし",
+      "accent": 0,
+      "meaning": "我",
+      "level": "N5"
+    },
+    {
+      "surface": "毎朝",
+      "reading": "まいあさ",
+      "accent": 1,
+      "meaning": "每天早上",
+      "level": "N5"
+    },
+    {
+      "surface": "そこ",
+      "reading": "そこ",
+      "accent": 0,
+      "meaning": "那里",
+      "level": "N5"
+    },
+    {
+      "surface": "熱い",
+      "reading": "あつい",
+      "accent": 2,
+      "meaning": "热的 / 烫的",
+      "level": "N5"
+    },
+    {
+      "surface": "コーヒー",
+      "reading": "コーヒー",
+      "accent": 3,
+      "meaning": "咖啡",
+      "level": "N5"
+    },
+    {
+      "surface": "飲みます",
+      "reading": "のみます",
+      "accent": 3,
+      "meaning": "喝（飲む的敬体）",
+      "level": "N5"
+    },
+    {
+      "surface": "前",
+      "reading": "まえ",
+      "accent": 1,
+      "meaning": "前面 / 之前",
+      "level": "N5"
+    },
+    {
+      "surface": "十分",
+      "reading": "じゅっぷん",
+      "accent": 1,
+      "meaning": "十分钟（注意促音变）",
+      "level": "N5"
+    },
+    {
+      "surface": "だけ",
+      "reading": "だけ",
+      "accent": 0,
+      "meaning": "仅仅 / 只",
+      "level": "N5"
+    },
+    {
+      "surface": "日本語",
+      "reading": "にほんご",
+      "accent": 0,
+      "meaning": "日语",
+      "level": "N5"
+    },
+    {
+      "surface": "本",
+      "reading": "ほん",
+      "accent": 1,
+      "meaning": "书",
+      "level": "N5"
+    },
+    {
+      "surface": "読みます",
+      "reading": "よみます",
+      "accent": 3,
+      "meaning": "阅读（読む的敬体）",
+      "level": "N5"
+    },
+    {
+      "surface": "新しい",
+      "reading": "あたらしい",
+      "accent": 4,
+      "meaning": "新的",
+      "level": "N5"
+    },
+    {
+      "surface": "言葉",
+      "reading": "ことば",
+      "accent": 3,
+      "meaning": "词语 / 语言",
+      "level": "N5"
+    },
+    {
+      "surface": "覚える",
+      "reading": "おぼえる",
+      "accent": 3,
+      "meaning": "记住 / 掌握",
+      "level": "N4"
+    },
+    {
+      "surface": "とき",
+      "reading": "とき",
+      "accent": 2,
+      "meaning": "…的时候",
+      "level": "N4"
+    },
+    {
+      "surface": "一度に",
+      "reading": "いちどに",
+      "accent": 0,
+      "meaning": "一次性地 / 同时",
+      "level": "N4"
+    },
+    {
+      "surface": "たくさん",
+      "reading": "たくさん",
+      "accent": 3,
+      "meaning": "很多",
+      "level": "N5"
+    },
+    {
+      "surface": "勉強しても",
+      "reading": "べんきょうしても",
+      "accent": 0,
+      "meaning": "即使学习也…（ても表让步）",
+      "level": "N4"
+    },
+    {
+      "surface": "忘れやすい",
+      "reading": "わすれやすい",
+      "accent": 0,
+      "meaning": "容易忘记（ます词干+やすい）",
+      "level": "N4"
+    },
+    {
+      "surface": "ですから",
+      "reading": "ですから",
+      "accent": 1,
+      "meaning": "因此 / 所以",
+      "level": "N4"
+    },
+    {
+      "surface": "十五分",
+      "reading": "じゅうごふん",
+      "accent": 3,
+      "meaning": "十五分钟",
+      "level": "N5"
+    },
+    {
+      "surface": "復習する",
+      "reading": "ふくしゅうする",
+      "accent": 0,
+      "meaning": "复习",
+      "level": "N4"
+    },
+    {
+      "surface": "ようにしています",
+      "reading": "ようにしています",
+      "accent": 0,
+      "meaning": "努力保持…习惯",
+      "level": "N3"
+    },
+    {
+      "surface": "間違えた",
+      "reading": "まちがえた",
+      "accent": 4,
+      "meaning": "弄错的 / 答错的",
+      "level": "N4"
+    },
+    {
+      "surface": "問題",
+      "reading": "もんだい",
+      "accent": 0,
+      "meaning": "问题 / 题目",
+      "level": "N5"
+    },
+    {
+      "surface": "もう一度",
+      "reading": "もういちど",
+      "accent": 0,
+      "meaning": "再一次",
+      "level": "N5"
+    },
+    {
+      "surface": "確かめると",
+      "reading": "たしかめると",
+      "accent": 0,
+      "meaning": "一确认的话（と表恒常条件）",
+      "level": "N4"
+    },
+    {
+      "surface": "自信",
+      "reading": "じしん",
+      "accent": 0,
+      "meaning": "自信",
+      "level": "N3"
+    },
+    {
+      "surface": "ついてきます",
+      "reading": "ついてきます",
+      "accent": 5,
+      "meaning": "逐渐具备 / 建立起来",
+      "level": "N4"
+    },
+    {
+      "surface": "連絡する",
+      "reading": "れんらくする",
+      "accent": 0,
+      "meaning": "联系 / 联络",
+      "level": "N4"
+    },
+    {
+      "surface": "ときは",
+      "reading": "ときは",
+      "accent": 2,
+      "meaning": "…的时候",
+      "level": "N4"
+    },
+    {
+      "surface": "最初に",
+      "reading": "さいしょに",
+      "accent": 0,
+      "meaning": "首先 / 最开始",
+      "level": "N4"
+    },
+    {
+      "surface": "伝える",
+      "reading": "つたえる",
+      "accent": 0,
+      "meaning": "传达 / 转告",
+      "level": "N4"
+    },
+    {
+      "surface": "大切",
+      "reading": "たいせつ",
+      "accent": 0,
+      "meaning": "重要 / 珍视",
+      "level": "N5"
+    },
+    {
+      "surface": "理由",
+      "reading": "りゆう",
+      "accent": 0,
+      "meaning": "理由 / 原因",
+      "level": "N4"
+    },
+    {
+      "surface": "長く",
+      "reading": "ながく",
+      "accent": 1,
+      "meaning": "长长地（い形连用副词化）",
+      "level": "N5"
+    },
+    {
+      "surface": "説明すると",
+      "reading": "せつめいすると",
+      "accent": 0,
+      "meaning": "如果解释的话",
+      "level": "N4"
+    },
+    {
+      "surface": "相手",
+      "reading": "あいて",
+      "accent": 3,
+      "meaning": "对方",
+      "level": "N3"
+    },
+    {
+      "surface": "何をすればいいか",
+      "reading": "なにをすればいいか",
+      "accent": 1,
+      "meaning": "该做什么才好",
+      "level": "N3"
+    },
+    {
+      "surface": "迷ってしまいます",
+      "reading": "まよってしまいます",
+      "accent": 0,
+      "meaning": "陷入困惑（てしまう表遗憾结果）",
+      "level": "N3"
+    },
+    {
+      "surface": "配慮",
+      "reading": "はいりょ",
+      "accent": 1,
+      "meaning": "关怀 / 体谅 / 顾虑",
+      "level": "N2"
+    },
+    {
+      "surface": "直接的",
+      "reading": "ちょくせつてき",
+      "accent": 0,
+      "meaning": "直接的",
+      "level": "N2"
+    },
+    {
+      "surface": "否定",
+      "reading": "ひてい",
+      "accent": 0,
+      "meaning": "否定",
+      "level": "N2"
+    },
+    {
+      "surface": "避ける",
+      "reading": "さける",
+      "accent": 2,
+      "meaning": "避开 / 避免",
+      "level": "N2"
+    },
+    {
+      "surface": "傾向",
+      "reading": "けいこう",
+      "accent": 0,
+      "meaning": "倾向 / 趋势",
+      "level": "N2"
+    },
+    {
+      "surface": "がある",
+      "reading": "がある",
+      "accent": 2,
+      "meaning": "有…的情况",
+      "level": "N4"
+    },
+    {
+      "surface": "検討",
+      "reading": "けんとう",
+      "accent": 0,
+      "meaning": "探讨 / 研究考虑",
+      "level": "N2"
+    },
+    {
+      "surface": "いたします",
+      "reading": "いたします",
+      "accent": 4,
+      "meaning": "做（する的自谦语）",
+      "level": "N3"
+    },
+    {
+      "surface": "表現",
+      "reading": "ひょうげん",
+      "accent": 3,
+      "meaning": "表达 / 表现",
+      "level": "N3"
+    },
+    {
+      "surface": "文脈",
+      "reading": "ぶんみゃく",
+      "accent": 0,
+      "meaning": "上下文 / 语境",
+      "level": "N2"
+    },
+    {
+      "surface": "丁寧",
+      "reading": "ていねい",
+      "accent": 1,
+      "meaning": "礼貌 / 周到",
+      "level": "N4"
+    },
+    {
+      "surface": "断り",
+      "reading": "ことわり",
+      "accent": 4,
+      "meaning": "拒绝 / 推辞",
+      "level": "N2"
+    },
+    {
+      "surface": "意味しかねない",
+      "reading": "いみしかねない",
+      "accent": 1,
+      "meaning": "有可能意味着…（かねない表顾虑可能）",
+      "level": "N2"
+    },
+    {
+      "surface": "おはようございます",
+      "reading": "おはようございます",
+      "accent": 0,
+      "meaning": "早上好",
+      "level": "N5"
+    },
+    {
+      "surface": "こんにちは",
+      "reading": "こんにちは",
+      "accent": 0,
+      "meaning": "你好；下午好",
+      "level": "N5"
+    },
+    {
+      "surface": "こんばんは",
+      "reading": "こんばんは",
+      "accent": 0,
+      "meaning": "晚上好",
+      "level": "N5"
+    },
+    {
+      "surface": "わたし",
+      "reading": "わたし",
+      "accent": 0,
+      "meaning": "我",
+      "level": "N5"
+    },
+    {
+      "surface": "名前",
+      "reading": "なまえ",
+      "accent": 0,
+      "meaning": "名字",
+      "level": "N5"
+    },
+    {
+      "surface": "一",
+      "reading": "いち",
+      "accent": 0,
+      "meaning": "一；1",
+      "level": "N5"
+    },
+    {
+      "surface": "二",
+      "reading": "に",
+      "accent": 0,
+      "meaning": "二；2",
+      "level": "N5"
+    },
+    {
+      "surface": "三",
+      "reading": "さん",
+      "accent": 0,
+      "meaning": "三；3",
+      "level": "N5"
+    },
+    {
+      "surface": "四",
+      "reading": "よん",
+      "accent": 0,
+      "meaning": "四；4",
+      "level": "N5"
+    },
+    {
+      "surface": "五",
+      "reading": "ご",
+      "accent": 0,
+      "meaning": "五；5",
+      "level": "N5"
+    },
+    {
+      "surface": "六",
+      "reading": "ろく",
+      "accent": 0,
+      "meaning": "六；6",
+      "level": "N5"
+    },
+    {
+      "surface": "七",
+      "reading": "なな",
+      "accent": 0,
+      "meaning": "七；7",
+      "level": "N5"
+    },
+    {
+      "surface": "八",
+      "reading": "はち",
+      "accent": 0,
+      "meaning": "八；8",
+      "level": "N5"
+    },
+    {
+      "surface": "九",
+      "reading": "きゅう",
+      "accent": 0,
+      "meaning": "九；9",
+      "level": "N5"
+    },
+    {
+      "surface": "十",
+      "reading": "じゅう",
+      "accent": 0,
+      "meaning": "十；10",
+      "level": "N5"
+    },
+    {
+      "surface": "父",
+      "reading": "ちち",
+      "accent": 0,
+      "meaning": "父亲（称自己的父亲）",
+      "level": "N5"
+    },
+    {
+      "surface": "母",
+      "reading": "はは",
+      "accent": 0,
+      "meaning": "母亲（称自己的母亲）",
+      "level": "N5"
+    },
+    {
+      "surface": "兄",
+      "reading": "あに",
+      "accent": 0,
+      "meaning": "哥哥（称自己的哥哥）",
+      "level": "N5"
+    },
+    {
+      "surface": "姉",
+      "reading": "あね",
+      "accent": 0,
+      "meaning": "姐姐（称自己的姐姐）",
+      "level": "N5"
+    },
+    {
+      "surface": "起きます",
+      "reading": "おきます",
+      "accent": 0,
+      "meaning": "起床",
+      "level": "N5"
+    },
+    {
+      "surface": "食べます",
+      "reading": "たべます",
+      "accent": 0,
+      "meaning": "吃",
+      "level": "N5"
+    },
+    {
+      "surface": "行きます",
+      "reading": "いきます",
+      "accent": 0,
+      "meaning": "去",
+      "level": "N5"
+    },
+    {
+      "surface": "帰ります",
+      "reading": "かえります",
+      "accent": 0,
+      "meaning": "回去；回家",
+      "level": "N5"
+    },
+    {
+      "surface": "経験",
+      "reading": "けいけん",
+      "accent": 0,
+      "meaning": "经历；经验",
+      "level": "N4"
+    },
+    {
+      "surface": "来週",
+      "reading": "らいしゅう",
+      "accent": 0,
+      "meaning": "下周",
+      "level": "N4"
+    },
+    {
+      "surface": "貸して",
+      "reading": "かして",
+      "accent": 0,
+      "meaning": "请借给我",
+      "level": "N4"
+    },
+    {
+      "surface": "写真",
+      "reading": "しゃしん",
+      "accent": 0,
+      "meaning": "照片",
+      "level": "N4"
+    },
+    {
+      "surface": "ごみ",
+      "reading": "ごみ",
+      "accent": 0,
+      "meaning": "垃圾",
+      "level": "N4"
+    },
+    {
+      "surface": "原因",
+      "reading": "げんいん",
+      "accent": 0,
+      "meaning": "原因",
+      "level": "N3"
+    },
+    {
+      "surface": "結果",
+      "reading": "けっか",
+      "accent": 0,
+      "meaning": "结果",
+      "level": "N3"
+    },
+    {
+      "surface": "天气导致的行程变更",
+      "reading": "てんこうによる よていへんこう",
+      "accent": 0,
+      "meaning": "读懂原因、条件和最终安排",
+      "level": "N3"
+    },
+    {
+      "surface": "進捗",
+      "reading": "しんちょく",
+      "accent": 0,
+      "meaning": "进展；进度",
+      "level": "N3"
+    },
+    {
+      "surface": "项目进度邮件",
+      "reading": "しんちょくほうこくの メール",
+      "accent": 0,
+      "meaning": "读懂完成事项、问题和下一步",
+      "level": "N3"
+    },
+    {
+      "surface": "线上学习的效果",
+      "reading": "オンラインがくしゅうの こうか",
+      "accent": 0,
+      "meaning": "识别主张、理由和限制条件",
+      "level": "N3"
+    },
+    {
+      "surface": "手続き",
+      "reading": "てつづき",
+      "accent": 0,
+      "meaning": "手续；程序",
+      "level": "N2"
+    },
+    {
+      "surface": "対象",
+      "reading": "たいしょう",
+      "accent": 0,
+      "meaning": "对象；适用范围",
+      "level": "N2"
+    },
+    {
+      "surface": "会员更新通知",
+      "reading": "かいいんこうしんの おしらせ",
+      "accent": 0,
+      "meaning": "读懂更新条件、材料、期限和例外",
+      "level": "N2"
+    },
+    {
+      "surface": "基準",
+      "reading": "きじゅん",
+      "accent": 0,
+      "meaning": "标准；基准",
+      "level": "N2"
+    },
+    {
+      "surface": "効率",
+      "reading": "こうりつ",
+      "accent": 0,
+      "meaning": "效率",
+      "level": "N2"
+    },
+    {
+      "surface": "办公方式比较",
+      "reading": "はたらきかたの ひかく",
+      "accent": 0,
+      "meaning": "比较效率、沟通和成本",
+      "level": "N2"
+    },
+    {
+      "surface": "影響",
+      "reading": "えいきょう",
+      "accent": 0,
+      "meaning": "影响",
+      "level": "N2"
+    },
+    {
+      "surface": "対策",
+      "reading": "たいさく",
+      "accent": 0,
+      "meaning": "对策",
+      "level": "N2"
+    },
+    {
+      "surface": "地方交通新闻",
+      "reading": "ちほうこうつうの ニュース",
+      "accent": 0,
+      "meaning": "梳理背景、措施和各方立场",
+      "level": "N2"
+    },
+    {
+      "surface": "示唆",
+      "reading": "しさ",
+      "accent": 0,
+      "meaning": "暗示；启示",
+      "level": "N1"
+    },
+    {
+      "surface": "見解",
+      "reading": "けんかい",
+      "accent": 0,
+      "meaning": "见解；正式看法",
+      "level": "N1"
+    },
+    {
+      "surface": "技术创新的评价语气",
+      "reading": "ぎじゅつかくしんへの ひょうか",
+      "accent": 0,
+      "meaning": "辨认赞许中的保留与批评强度",
+      "level": "N1"
+    },
+    {
+      "surface": "論拠",
+      "reading": "ろんきょ",
+      "accent": 0,
+      "meaning": "论据；依据",
+      "level": "N1"
+    },
+    {
+      "surface": "反論",
+      "reading": "はんろん",
+      "accent": 0,
+      "meaning": "反驳；反论",
+      "level": "N1"
+    },
+    {
+      "surface": "指标能否代表成果",
+      "reading": "しひょうと せいかの かんけい",
+      "accent": 0,
+      "meaning": "追踪反论与作者最终立场",
+      "level": "N1"
+    },
+    {
+      "surface": "背景",
+      "reading": "はいけい",
+      "accent": 0,
+      "meaning": "背景；背后因素",
+      "level": "N1"
+    },
+    {
+      "surface": "概観",
+      "reading": "がいかん",
+      "accent": 0,
+      "meaning": "概览；总体观察",
+      "level": "N1"
+    },
+    {
+      "surface": "城市更新的多源报道",
+      "reading": "さいかいはつを めぐる ほうどう",
+      "accent": 0,
+      "meaning": "整合政策目标、居民意见和数据限制",
+      "level": "N1"
+    }
+  ]
+}

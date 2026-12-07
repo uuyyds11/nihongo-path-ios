@@ -1,0 +1,19 @@
+# Build outputs & dependencies
+node_modules/
+web/node_modules/
+dist-web/
+target/
+crates/nihongo-core/target/
+server/target/
+src-tauri/target/
+src-tauri/gen/
+logs/
+release/
+
+# Local runtime databases, personal seeds & Windows binaries
+data/*.db
+data/*.db-shm
+data/*.db-wal
+data/legacy-user-seed.json
+*.dll
+*.exe

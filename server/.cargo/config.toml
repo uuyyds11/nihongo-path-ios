@@ -1,0 +1,2 @@
+[env]
+SQLITE3_LIB_DIR = "D:\\Develop_env\\sqlite"

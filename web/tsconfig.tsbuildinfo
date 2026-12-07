@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/mobileshell.tsx","./src/components/mobileui.tsx","./src/components/pitchaccentbadge.tsx","./src/lib/api.ts","./src/lib/romaji.ts","./src/pages/mobiledrillspage.tsx","./src/pages/mobilehomepage.tsx","./src/pages/mobileimmersepage.tsx","./src/pages/mobilemepage.tsx","./src/pages/mobiletodaypage.tsx"],"version":"5.9.3"}
